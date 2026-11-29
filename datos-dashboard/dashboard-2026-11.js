@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-28 17:47:57","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260006099",""],
+SABANA_MES['2026-11'] = [["2026-11-28 19:09:40","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Efectivo","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260005040",""],
+["2026-11-28 18:59:20","CAÑAVERAL","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","NANCY MARCELA PELAYO AMADO","pagado","Cuota cambiada","20260002655",""],
+["2026-11-28 18:52:23","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Datáfono","JHON ALEXANDER GUARIN CORREDOR","pagado","Primera cuota de siempre","20260005039",""],
+["2026-11-28 18:48:24","JARDIN PLAZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260004368",""],
+["2026-11-28 18:48:15","JARDIN PLAZA","Cuota","PLAN MENSUAL",165000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260004367",""],
+["2026-11-28 18:12:28","BOULEVARD","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Datáfono","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260004805",""],
+["2026-11-28 17:57:32","CEIBA 2","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Datáfono","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260006100",""],
+["2026-11-28 17:47:57","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260006099",""],
 ["2026-11-28 17:47:35","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260006098",""],
 ["2026-11-28 17:42:59","CEIBA 2","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Datáfono","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260006097",""],
 ["2026-11-28 17:32:58","SAN PIO","Bono de espacio","Tiquetera 1 Dia",40000,"Datáfono","NATHALY REYES ORTIZ","pagado","","20260005038",""],
