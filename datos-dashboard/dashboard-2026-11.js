@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-28 19:09:40","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Efectivo","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260005040",""],
+SABANA_MES['2026-11'] = [["2026-11-28 21:12:46","CAÑAVERAL","Cuota","Plan Bimestre 2026",180000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002657",""],
+["2026-11-28 21:07:52","CAÑAVERAL","Cuota","Plan Bimestre 2026",180000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002656",""],
+["2026-11-28 20:13:34","JARDIN PLAZA","Cuota","Plan Bimestre 2026",180000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260004370",""],
+["2026-11-28 20:11:46","JARDIN PLAZA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260004369",""],
+["2026-11-28 19:53:12","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","LUZ FANNY RINCON","pagado","Cuota cambiada","20260005098",""],
+["2026-11-28 19:28:39","CEIBA 2","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Transferencia","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260006102",""],
+["2026-11-28 19:28:12","CEIBA 2","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Transferencia","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260006101",""],
+["2026-11-28 19:09:40","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Efectivo","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260005040",""],
 ["2026-11-28 18:59:20","CAÑAVERAL","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","NANCY MARCELA PELAYO AMADO","pagado","Cuota cambiada","20260002655",""],
 ["2026-11-28 18:52:23","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Datáfono","JHON ALEXANDER GUARIN CORREDOR","pagado","Primera cuota de siempre","20260005039",""],
 ["2026-11-28 18:48:24","JARDIN PLAZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260004368",""],
