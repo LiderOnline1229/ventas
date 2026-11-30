@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-30 18:21:48","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","MARIA NATALY RAMIREZ DELGADO","pagado","Cuota renovada","20260004403",""],
+SABANA_MES['2026-11'] = [["2026-11-30 18:36:21","PRADO","Bono servicio profesional","Entrenamiento personalizado 12 sesiones",490000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004097",""],
+["2026-11-30 18:35:05","PRADO","Bono servicio profesional","Entrenamiento Semi Personalizado 12 sesiones",390000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004096",""],
+["2026-11-30 18:32:22","PRADO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260004095",""],
+["2026-11-30 18:27:03","CIUDADELA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260003566",""],
+["2026-11-30 18:23:11","DE LA CUESTA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",200000,"Transferencia","LILIBETH URIBE","pagado","Cuota cambiada","20260005135",""],
+["2026-11-30 18:21:48","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","MARIA NATALY RAMIREZ DELGADO","pagado","Cuota renovada","20260004403",""],
 ["2026-11-30 18:10:07","JARDIN PLAZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Datáfono","MARIA NATALY RAMIREZ DELGADO","pagado","Primera cuota de siempre","20260004402",""],
 ["2026-11-30 18:07:35","CIUDADELA","Bono servicio profesional","Entrenamiento personalizado 12 sesiones",490000,"Datáfono","JULIAN LEONARDO RUEDA LEON","pagado","","20260003565",""],
 ["2026-11-30 18:05:52","CIUDADELA","Bono servicio profesional","Valoracion Deportologo",149000,"Datáfono","JULIAN LEONARDO RUEDA LEON","pagado","","20260003564",""],
