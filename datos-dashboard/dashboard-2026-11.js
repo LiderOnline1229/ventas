@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-30 15:46:25","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","SARA SOFIA URIBE BRAVO","pagado","Primera cuota de siempre","20260005059",""],
+SABANA_MES['2026-11'] = [["2026-11-30 15:53:51","PROVENZA","Cuota","Plan Bimestre 2026 (no vender)",180000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260003149",""],
+["2026-11-30 15:46:25","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","SARA SOFIA URIBE BRAVO","pagado","Primera cuota de siempre","20260005059",""],
 ["2026-11-30 15:45:10","PRADO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260004084",""],
 ["2026-11-30 15:41:11","DE LA CUESTA","Cuota","Plan Vuelve a Entrenar $49900 (No vender)",99900,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260005125",""],
 ["2026-11-30 15:37:00","JARDIN PLAZA","Bono de espacio","ACCESS DAY",0,"Gratis","MARIA NATALY RAMIREZ DELGADO","pagado","","20260004392",""],
