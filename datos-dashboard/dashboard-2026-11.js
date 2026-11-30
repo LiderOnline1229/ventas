@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-30 08:28:52","CEIBA 2","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260006110",""],
+SABANA_MES['2026-11'] = [["2026-11-30 08:54:28","SAN PIO","Bono servicio profesional","Entrenamiento semi personalizado 12 sesiones",390000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260005051",""],
+["2026-11-30 08:53:54","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","LILIANA SUAREZ","pagado","","20260004818",""],
+["2026-11-30 08:28:52","CEIBA 2","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260006110",""],
 ["2026-11-30 08:20:00","PROVENZA","Bono servicio profesional","Valoracion Deportologo",149000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","","20260003141",""],
 ["2026-11-30 08:17:57","CAÑAVERAL","Cuota","PLAN MENSUAL",165000,"Datáfono","NANCY MARCELA PELAYO AMADO","pagado","Cuota renovada","20260002666",""],
 ["2026-11-30 08:01:10","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004077",""],
