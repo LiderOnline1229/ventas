@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-30 11:37:53","PRADO","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004081",""],
+SABANA_MES['2026-11'] = [["2026-11-30 12:00:10","SAN PIO","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260005054",""],
+["2026-11-30 11:58:44","PRADO","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Datáfono","Marlon Stiven Gelves Carrillo","pagado","Cuota cambiada","20260004082",""],
+["2026-11-30 11:58:42","DE LA CUESTA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO + obsequio adicional",690000,"Datáfono","OSCAR M ALBARRACIN","pagado","Cuota cambiada","20260005117",""],
+["2026-11-30 11:56:52","DE LA CUESTA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","OSCAR M ALBARRACIN","pagado","Primera cuota de siempre","20260005116",""],
+["2026-11-30 11:55:58","DE LA CUESTA","Cuota","Plan Vuelve a Entrenar $49900 (No vender)",99900,"Tarjeta","GEIDYS ELIANA SAJONERO ARRIETA","pagado","Cuota renovada","20260005115",""],
+["2026-11-30 11:53:21","DE LA CUESTA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Datáfono","OSCAR M ALBARRACIN","pagado","Primera cuota de siempre","20260005114",""],
+["2026-11-30 11:49:54","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",590000,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Cuota cambiada","20260004827",""],
+["2026-11-30 11:37:53","PRADO","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004081",""],
 ["2026-11-30 11:36:54","DE LA CUESTA","Cuota","Plan Vuelve a Entrenar $49900 (No vender)",99900,"Tarjeta","GEIDYS ELIANA SAJONERO ARRIETA","pagado","Cuota renovada","20260005113",""],
 ["2026-11-30 11:35:25","BOULEVARD","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO + obsequio adicional",690000,"Transferencia","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","Primera cuota de siempre","20260004826",""],
 ["2026-11-30 11:35:16","CEIBA 2","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006114",""],
