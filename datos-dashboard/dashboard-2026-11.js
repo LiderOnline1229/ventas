@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-30 18:10:07","JARDIN PLAZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Datáfono","MARIA NATALY RAMIREZ DELGADO","pagado","Primera cuota de siempre","20260004402",""],
+SABANA_MES['2026-11'] = [["2026-11-30 18:21:48","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","MARIA NATALY RAMIREZ DELGADO","pagado","Cuota renovada","20260004403",""],
+["2026-11-30 18:10:07","JARDIN PLAZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Datáfono","MARIA NATALY RAMIREZ DELGADO","pagado","Primera cuota de siempre","20260004402",""],
 ["2026-11-30 18:07:35","CIUDADELA","Bono servicio profesional","Entrenamiento personalizado 12 sesiones",490000,"Datáfono","JULIAN LEONARDO RUEDA LEON","pagado","","20260003565",""],
 ["2026-11-30 18:05:52","CIUDADELA","Bono servicio profesional","Valoracion Deportologo",149000,"Datáfono","JULIAN LEONARDO RUEDA LEON","pagado","","20260003564",""],
 ["2026-11-30 18:03:38","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260004401",""],
