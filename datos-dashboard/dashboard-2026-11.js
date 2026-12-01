@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-30 09:41:00","BOULEVARD","Cuota","Plan semestre corporativo",0,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Cuota renovada","20260004893",""],
+SABANA_MES['2026-11'] = [["2026-11-30 12:14:00","SAN PIO","Bono servicio profesional","Valoracion Nutricionista",90000,"Efectivo","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","","20260005097",""],
+["2026-11-30 12:13:00","BOULEVARD","Bono servicio profesional","Valoracion Nutricionista",90000,"Efectivo","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","","20260004900",""],
+["2026-11-30 11:15:00","CIUDADELA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","JULIAN LEONARDO RUEDA LEON","pagado","Primera cuota de siempre","20260003592",""],
+["2026-11-30 09:41:00","BOULEVARD","Cuota","Plan semestre corporativo",0,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Cuota renovada","20260004893",""],
 ["2026-11-30 09:39:00","BOULEVARD","Cuota","Plan semestre corporativo",0,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Cuota renovada","20260004892",""],
 ["2026-11-30 09:19:00","BOULEVARD","Cuota","Plan semestre corporativo",-737500,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","devolución","Cuota renovada","20260004890","20260004825 - 30/11/2026"],
 ["2026-11-30 09:19:00","BOULEVARD","Cuota","Plan semestre corporativo",-737500,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","devolución","Cuota renovada","20260004889","20260004823 - 30/11/2026"],
