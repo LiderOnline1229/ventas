@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-01 08:51:30","PROVENZA","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","ANA MARIA FLOREZ","pagado","","20260003172",""],
+SABANA_MES['2026-12'] = [["2026-12-01 09:21:59","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260005166",""],
+["2026-12-01 09:20:55","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260004891",""],
+["2026-12-01 09:15:22","SAN PIO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",79600,"Tarjeta","","pagado","Cuota renovada","20260005093",""],
+["2026-12-01 09:15:12","SAN PIO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",79600,"Tarjeta","","pagado","Cuota renovada","20260005092",""],
+["2026-12-01 08:51:30","PROVENZA","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","ANA MARIA FLOREZ","pagado","","20260003172",""],
 ["2026-12-01 08:45:13","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260006166",""],
 ["2026-12-01 08:45:04","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260006165",""],
 ["2026-12-01 08:45:04","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260006164",""],
