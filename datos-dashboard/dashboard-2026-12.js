@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-01 16:54:03","DE LA CUESTA","Cuota","PLAN MENSUAL",165000,"Transferencia","LILIBETH URIBE","pagado","Cuota cambiada","20260005172",""],
+SABANA_MES['2026-12'] = [["2026-12-01 17:00:03","DE LA CUESTA","Cuota","Plan Vuelve a Entrenar $9900 (No vender)",89900,"Tarjeta","","pagado","Cuota renovada","20260005173",""],
+["2026-12-01 16:54:03","DE LA CUESTA","Cuota","PLAN MENSUAL",165000,"Transferencia","LILIBETH URIBE","pagado","Cuota cambiada","20260005172",""],
 ["2026-12-01 16:53:52","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005107",""],
 ["2026-12-01 16:50:38","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Datáfono","SARA SOFIA URIBE BRAVO","pagado","Primera cuota de siempre","20260005106",""],
 ["2026-12-01 16:50:02","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Marlon Stiven Gelves Carrillo","pagado","","20260004135",""],
