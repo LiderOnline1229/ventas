@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-01 09:21:59","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260005166",""],
+SABANA_MES['2026-12'] = [["2026-12-01 09:48:24","PROVENZA","Bono de espacio","Tiquetera 8",84000,"Efectivo","GABRIELA BALLESTEROS SANTOS","pagado","","20260003174",""],
+["2026-12-01 09:45:52","PROVENZA","Bono de espacio","Tiquetera 8",84000,"Efectivo","GABRIELA BALLESTEROS SANTOS","pagado","","20260003173",""],
+["2026-12-01 09:41:30","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Datáfono","Gerson Andres Triana Romero","pagado","Primera cuota de siempre","20260005094",""],
+["2026-12-01 09:21:59","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260005166",""],
 ["2026-12-01 09:20:55","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260004891",""],
 ["2026-12-01 09:15:22","SAN PIO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",79600,"Tarjeta","","pagado","Cuota renovada","20260005093",""],
 ["2026-12-01 09:15:12","SAN PIO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",79600,"Tarjeta","","pagado","Cuota renovada","20260005092",""],

@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-30 09:19:00","BOULEVARD","Cuota","Plan semestre corporativo",-737500,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","devolución","Cuota renovada","20260004890","20260004825 - 30/11/2026"],
+SABANA_MES['2026-11'] = [["2026-11-30 09:41:00","BOULEVARD","Cuota","Plan semestre corporativo",0,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Cuota renovada","20260004893",""],
+["2026-11-30 09:39:00","BOULEVARD","Cuota","Plan semestre corporativo",0,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Cuota renovada","20260004892",""],
+["2026-11-30 09:19:00","BOULEVARD","Cuota","Plan semestre corporativo",-737500,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","devolución","Cuota renovada","20260004890","20260004825 - 30/11/2026"],
 ["2026-11-30 09:19:00","BOULEVARD","Cuota","Plan semestre corporativo",-737500,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","devolución","Cuota renovada","20260004889","20260004823 - 30/11/2026"],
 ["2026-11-30 23:44:18","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260005083",""],
 ["2026-11-30 23:39:24","SAN PIO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005082",""],
