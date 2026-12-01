@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-30 19:34:31","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260004867",""],
+SABANA_MES['2026-11'] = [["2026-11-30 19:54:54","PRADO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004102",""],
+["2026-11-30 19:51:10","PRADO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO + obsequio adicional",690000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004101",""],
+["2026-11-30 19:49:56","CAÑAVERAL","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO + obsequio adicional",690000,"Transferencia","NANCY MARCELA PELAYO AMADO","pagado","Primera cuota de siempre","20260002675",""],
+["2026-11-30 19:46:50","DE LA CUESTA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005143",""],
+["2026-11-30 19:42:48","CIUDADELA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Efectivo","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260003578",""],
+["2026-11-30 19:41:01","PARQUE CENTRAL","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","LILIBETH URIBE","pagado","Primera cuota de siempre","20260002518",""],
+["2026-11-30 19:34:31","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260004867",""],
 ["2026-11-30 19:29:36","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","SARA SOFIA URIBE BRAVO","pagado","","20260005073",""],
 ["2026-11-30 19:29:25","PARQUE CENTRAL","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","MARCELA GOMEZ","pagado","Primera cuota de siempre","20260002517",""],
 ["2026-11-30 19:28:50","BOULEVARD","Bono servicio profesional","Entrenamiento Semi Personalizado 8 sesiones",280000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004866",""],
