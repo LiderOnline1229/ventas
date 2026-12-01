@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-01 14:13:12","CIUDADELA","Cuota","PLAN MES",165000,"Efectivo","Elkin Daniel Gil Castañeda","pagado","Primera cuota de siempre","20260003597",""],
+SABANA_MES['2026-12'] = [["2026-12-01 14:49:51","BOULEVARD","Cuota","Plan mes corporativo - 70",70000,"Transferencia","LILIANA SUAREZ","pagado","Cuota renovada","20260004904",""],
+["2026-12-01 14:13:12","CIUDADELA","Cuota","PLAN MES",165000,"Efectivo","Elkin Daniel Gil Castañeda","pagado","Primera cuota de siempre","20260003597",""],
 ["2026-12-01 14:11:11","PROVENZA","Bono servicio profesional","Entrenamiento personalizado 12 sesiones",490000,"Transferencia","JORGE  IVAN VALDE","pagado","","20260003177",""],
 ["2026-12-01 13:53:13","CAÑAVERAL","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Datáfono","JHON ALEXANDER GUARIN CORREDOR","pagado","Primera cuota de siempre","20260002683",""],
 ["2026-12-01 13:47:37","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260006171",""],
