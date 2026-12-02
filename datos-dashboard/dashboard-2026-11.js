@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-11'] = [["2026-11-27 00:00:00","PROVENZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO + obsequio adicional",-690000,"Transferencia","JHON ALEXANDER GUARIN CORREDOR","devolución","Cuota renovada","20260003179","20260003122 - 27/11/2026"],
+SABANA_MES['2026-11'] = [["2026-11-27 00:00:00","PROVENZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","JHON ALEXANDER GUARIN CORREDOR","pagado","Cuota cambiada","20260003180",""],
+["2026-11-27 00:00:00","PROVENZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO + obsequio adicional",-690000,"Transferencia","JHON ALEXANDER GUARIN CORREDOR","devolución","Cuota renovada","20260003179","20260003122 - 27/11/2026"],
 ["2026-11-30 12:14:00","SAN PIO","Bono servicio profesional","Valoracion Nutricionista",90000,"Efectivo","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","","20260005097",""],
 ["2026-11-30 12:13:00","BOULEVARD","Bono servicio profesional","Valoracion Nutricionista",90000,"Efectivo","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","","20260004900",""],
 ["2026-11-30 11:15:00","CIUDADELA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","JULIAN LEONARDO RUEDA LEON","pagado","Primera cuota de siempre","20260003592",""],
