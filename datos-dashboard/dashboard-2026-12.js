@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-02 10:50:34","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004153",""],
+SABANA_MES['2026-12'] = [["2026-12-02 11:38:55","BOULEVARD","Bono de espacio","Tiquetera 8",84000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260004928",""],
+["2026-12-02 11:38:34","BOULEVARD","Bono servicio profesional","Entrenamiento personalizado 8 sesiones",410000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260004927",""],
+["2026-12-02 11:22:13","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","NICOL YAZURI BECERRA GUEVARA","pagado","Cuota renovada","20260005126",""],
+["2026-12-02 11:16:07","SAN PIO","Cuota","PLAN BASICO MENSUAL CAMBIO TARJETA",79600,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota cambiada","20260005125",""],
+["2026-12-02 11:05:04","PRADO","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004154",""],
+["2026-12-02 10:50:34","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004153",""],
 ["2026-12-02 10:46:55","CEIBA 2","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Datáfono","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260006204",""],
 ["2026-12-02 10:44:32","SAN PIO","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Datáfono","Gerson Andres Triana Romero","pagado","Primera cuota de siempre","20260005124",""],
 ["2026-12-02 10:42:36","JARDIN PLAZA","Cuota","PLAN MENSUAL",165000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Cuota renovada","20260004441",""],
