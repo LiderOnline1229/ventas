@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-02 07:09:45","PRADO","Cuota","Plan Bimestre 2026",180000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004152",""],
+SABANA_MES['2026-12'] = [["2026-12-02 08:59:02","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","OSCAR M ALBARRACIN","pagado","","20260005181",""],
+["2026-12-02 08:56:57","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","OSCAR M ALBARRACIN","pagado","","20260005180",""],
+["2026-12-02 08:45:14","CEIBA 2","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260006201",""],
+["2026-12-02 08:36:42","PROVENZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Otro","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260003186",""],
+["2026-12-02 08:08:34","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","YERLY TATIANA SANTOS PALOMINO","pagado","Cuota renovada","20260005179",""],
+["2026-12-02 07:09:45","PRADO","Cuota","Plan Bimestre 2026",180000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004152",""],
 ["2026-12-02 07:04:48","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004151",""],
 ["2026-12-02 07:01:43","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004150",""],
 ["2026-12-02 07:00:40","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004149",""],
