@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-02 08:59:02","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","OSCAR M ALBARRACIN","pagado","","20260005181",""],
+SABANA_MES['2026-12'] = [["2026-12-02 09:15:13","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260006202",""],
+["2026-12-02 09:09:46","SAN PIO","Cuota","PLAN MENSUAL",165000,"Datáfono","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260005122",""],
+["2026-12-02 09:05:52","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","DANICA ANDREA GARCIA MONTERO","pagado","","20260004926",""],
+["2026-12-02 08:59:02","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","OSCAR M ALBARRACIN","pagado","","20260005181",""],
 ["2026-12-02 08:56:57","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","OSCAR M ALBARRACIN","pagado","","20260005180",""],
 ["2026-12-02 08:45:14","CEIBA 2","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260006201",""],
 ["2026-12-02 08:36:42","PROVENZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Otro","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260003186",""],
