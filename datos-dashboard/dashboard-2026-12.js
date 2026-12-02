@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-02 12:45:40","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260005183",""],
+SABANA_MES['2026-12'] = [["2026-12-02 14:15:18","CAÑAVERAL","Cuota","EASY FAST (no vender)",109900,"Tarjeta","","pagado","Cuota renovada","20260002689",""],
+["2026-12-02 13:58:52","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIANA SUAREZ","pagado","","20260004931",""],
+["2026-12-02 13:37:10","CEIBA 2","Cuota","Plan semestre corporativo",398250,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota renovada","20260006205",""],
+["2026-12-02 13:30:41","PROVENZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","ANDREA NATALIA MONTEALEGRE SERRANO","pagado","Primera cuota de siempre","20260003190",""],
+["2026-12-02 13:10:08","JARDIN PLAZA","Cuota","Plan Corporativo 5 meses",380000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260004443",""],
+["2026-12-02 13:08:20","JARDIN PLAZA","Cuota","Plan Corporativo 5 meses",380000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260004442",""],
+["2026-12-02 13:06:32","PRADO","Cuota","Plan Bimestre 2026 BOT",180000,"Tarjeta","Fabian Romero","pagado","Primera cuota de siempre","20260004155",""],
+["2026-12-02 12:45:40","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260005183",""],
 ["2026-12-02 12:45:26","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004930",""],
 ["2026-12-02 12:45:17","PROVENZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260003189",""],
 ["2026-12-02 12:30:14","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260005131",""],
