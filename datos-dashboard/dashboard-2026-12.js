@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-02 14:15:18","CAÑAVERAL","Cuota","EASY FAST (no vender)",109900,"Tarjeta","","pagado","Cuota renovada","20260002689",""],
+SABANA_MES['2026-12'] = [["2026-12-02 14:47:33","CIUDADELA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JUAN FELIPE RANGEL RUEDA","pagado","Cuota renovada","20260003605",""],
+["2026-12-02 14:45:20","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260005186",""],
+["2026-12-02 14:41:54","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","MARIA JOSE SANCHEZ HEREDIA","pagado","Cuota cambiada","20260005185",""],
+["2026-12-02 14:40:32","DE LA CUESTA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Datáfono","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005184",""],
+["2026-12-02 14:34:13","BOULEVARD","Cuota","Plan mes corporativo - 79",79000,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260004932",""],
+["2026-12-02 14:15:18","CAÑAVERAL","Cuota","EASY FAST (no vender)",109900,"Tarjeta","","pagado","Cuota renovada","20260002689",""],
 ["2026-12-02 13:58:52","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIANA SUAREZ","pagado","","20260004931",""],
 ["2026-12-02 13:37:10","CEIBA 2","Cuota","Plan semestre corporativo",398250,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota renovada","20260006205",""],
 ["2026-12-02 13:30:41","PROVENZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","ANDREA NATALIA MONTEALEGRE SERRANO","pagado","Primera cuota de siempre","20260003190",""],
