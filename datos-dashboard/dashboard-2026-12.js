@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-02 10:27:50","PARQUE CENTRAL","Cuota","Plan Bimestre 2026",180000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002543",""],
+SABANA_MES['2026-12'] = [["2026-12-02 10:50:34","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004153",""],
+["2026-12-02 10:46:55","CEIBA 2","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Datáfono","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260006204",""],
+["2026-12-02 10:44:32","SAN PIO","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Datáfono","Gerson Andres Triana Romero","pagado","Primera cuota de siempre","20260005124",""],
+["2026-12-02 10:42:36","JARDIN PLAZA","Cuota","PLAN MENSUAL",165000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Cuota renovada","20260004441",""],
+["2026-12-02 10:42:23","PROVENZA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Transferencia","GABRIELA BALLESTEROS SANTOS","pagado","Cuota cambiada","20260003188",""],
+["2026-12-02 10:41:55","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260006203",""],
+["2026-12-02 10:37:39","PROVENZA","Cuota","Plan Bimestre 2026 (no vender)",180000,"Efectivo","GABRIELA BALLESTEROS SANTOS","pagado","Primera cuota de siempre","20260003187",""],
+["2026-12-02 10:27:50","PARQUE CENTRAL","Cuota","Plan Bimestre 2026",180000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002543",""],
 ["2026-12-02 10:00:57","JARDIN PLAZA","Cuota","BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",690000,"Transferencia","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260004440",""],
 ["2026-12-02 09:51:45","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260004439",""],
 ["2026-12-02 09:45:20","SAN PIO","Cuota","EASY FAST (no vender)",109900,"Tarjeta","KAMILO DOMINIC GOMEZ BASTIDAS","pagado","Cuota renovada","20260005123",""],
