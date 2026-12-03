@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-03 12:45:14","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260005201",""],
+SABANA_MES['2026-12'] = [["2026-12-03 14:15:20","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004954",""],
+["2026-12-03 14:15:19","SAN PIO","Cuota","EASY FAST (no vender)",109900,"Tarjeta","","pagado","Cuota renovada","20260005148",""],
+["2026-12-03 14:06:04","PRADO","Bono de espacio","Tiquetera 8",84000,"Transferencia","SARA SOFIA URIBE BRAVO","pagado","","20260004169",""],
+["2026-12-03 13:41:47","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Primera cuota de siempre","20260005203",""],
+["2026-12-03 13:28:48","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","DAHIANNARA DURAN RUEDA","pagado","Cuota cambiada","20260005202",""],
+["2026-12-03 13:17:34","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260005147",""],
+["2026-12-03 13:00:10","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Kely xiomara pastran mora","pagado","","20260004953",""],
+["2026-12-03 12:45:14","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260005201",""],
 ["2026-12-03 12:29:43","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260005146",""],
 ["2026-12-03 12:24:04","SAN PIO","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260005145",""],
 ["2026-12-03 12:22:52","CEIBA 2","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260006241",""],
