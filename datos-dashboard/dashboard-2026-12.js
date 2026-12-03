@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-03 14:48:53","BOULEVARD","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",9900,"Tarjeta","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260004957",""],
+SABANA_MES['2026-12'] = [["2026-12-03 15:30:27","CEIBA 2","Cuota","Plan Vuelve a Entrenar $49900 (No vender)",99900,"Tarjeta","","pagado","Cuota renovada","20260006242",""],
+["2026-12-03 15:24:05","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIBETH URIBE","pagado","","20260005204",""],
+["2026-12-03 15:17:17","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Cuota cambiada","20260004960",""],
+["2026-12-03 15:15:26","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004959",""],
+["2026-12-03 15:15:16","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004958",""],
+["2026-12-03 14:48:53","BOULEVARD","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",9900,"Tarjeta","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260004957",""],
 ["2026-12-03 14:46:12","BOULEVARD","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260004956",""],
 ["2026-12-03 14:32:06","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260004955",""],
 ["2026-12-03 14:23:46","CIUDADELA","Bono de espacio","Tiquetera 1 Dia",40000,"Datáfono","JULIAN LEONARDO RUEDA LEON","pagado","","20260003619",""],
