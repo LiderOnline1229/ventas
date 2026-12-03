@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-03 14:32:06","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260004955",""],
+SABANA_MES['2026-12'] = [["2026-12-03 14:48:53","BOULEVARD","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",9900,"Tarjeta","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260004957",""],
+["2026-12-03 14:46:12","BOULEVARD","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260004956",""],
+["2026-12-03 14:32:06","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260004955",""],
 ["2026-12-03 14:23:46","CIUDADELA","Bono de espacio","Tiquetera 1 Dia",40000,"Datáfono","JULIAN LEONARDO RUEDA LEON","pagado","","20260003619",""],
 ["2026-12-03 14:15:20","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004954",""],
 ["2026-12-03 14:15:19","SAN PIO","Cuota","EASY FAST (no vender)",109900,"Tarjeta","","pagado","Cuota renovada","20260005148",""],
