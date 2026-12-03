@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-03 16:35:36","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006249",""],
+SABANA_MES['2026-12'] = [["2026-12-03 16:59:31","JARDIN PLAZA","Cuota","RECURRENCIA PLAN FLEXIBLE PRO",396000,"Transferencia","ANGIE BERNAL","pagado","Cuota cambiada","20260004450",""],
+["2026-12-03 16:58:58","DE LA CUESTA","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",650000,"Datáfono","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005210",""],
+["2026-12-03 16:56:54","DE LA CUESTA","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",650000,"Datáfono","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005209",""],
+["2026-12-03 16:56:40","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006251",""],
+["2026-12-03 16:55:33","CEIBA 2","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",650000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260006250",""],
+["2026-12-03 16:35:36","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006249",""],
 ["2026-12-03 16:32:41","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006248",""],
 ["2026-12-03 16:31:11","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006247",""],
 ["2026-12-03 16:24:06","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Efectivo","NATALIA ANDREA RANGEL TORRA","pagado","","20260004170",""],
