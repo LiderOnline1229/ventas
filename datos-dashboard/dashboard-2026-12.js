@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-04 14:58:59","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","DANIMAR  MONCADA","pagado","Cuota renovada","20260004455",""],
+SABANA_MES['2026-12'] = [["2026-12-04 15:06:28","PRADO","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260004187",""],
+["2026-12-04 15:02:00","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Datáfono","KARINA CORONEL RUEDAS","pagado","","20260006265",""],
+["2026-12-04 14:58:59","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","DANIMAR  MONCADA","pagado","Cuota renovada","20260004455",""],
 ["2026-12-04 14:58:35","PRADO","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260004186",""],
 ["2026-12-04 14:54:37","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",590000,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260004985",""],
 ["2026-12-04 14:43:33","BOULEVARD","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","JULIAN LEONARDO RUEDA LEON","pagado","Primera cuota de siempre","20260004984",""],
