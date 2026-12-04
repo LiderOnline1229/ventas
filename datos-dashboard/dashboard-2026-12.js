@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-04 13:27:26","JARDIN PLAZA","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260004454",""],
+SABANA_MES['2026-12'] = [["2026-12-04 14:30:00","CAÑAVERAL","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Otro","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260002701",""],
+["2026-12-04 14:29:37","PROVENZA","Bono servicio profesional","Valoracion Deportologo",149000,"Transferencia","GABRIELA BALLESTEROS SANTOS","pagado","","20260003201",""],
+["2026-12-04 13:27:26","JARDIN PLAZA","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260004454",""],
 ["2026-12-04 13:15:03","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004981",""],
 ["2026-12-04 13:09:23","CEIBA 2","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006264",""],
 ["2026-12-04 13:03:57","DE LA CUESTA","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","","20260005225",""],
