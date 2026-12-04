@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-04 10:55:32","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",590000,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260004978",""],
+SABANA_MES['2026-12'] = [["2026-12-04 11:49:57","CAÑAVERAL","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Datáfono","NANCY MARCELA PELAYO AMADO","pagado","Primera cuota de siempre","20260002699",""],
+["2026-12-04 11:46:15","BOULEVARD","Cuota","Plan Bimestre 2026 BOT",180000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260004980",""],
+["2026-12-04 11:45:06","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004979",""],
+["2026-12-04 10:55:32","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",590000,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260004978",""],
 ["2026-12-04 10:38:39","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Primera cuota de siempre","20260005155",""],
 ["2026-12-04 10:35:16","PRADO","Cuota","PLAN SEMESTRE 2026 + 2 MESES OBSEQUIO",590000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","Cuota cambiada","20260004183",""],
 ["2026-12-04 10:34:45","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Primera cuota de siempre","20260004977",""],
