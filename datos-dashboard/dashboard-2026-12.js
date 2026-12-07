@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-07 16:59:22","JARDIN PLAZA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Datáfono","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260004500",""],
+SABANA_MES['2026-12'] = [["2026-12-07 17:02:11","CAÑAVERAL","Cuota","Plan Vuelve a Entrenar $9900 (No vender)",89900,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260002716",""],
+["2026-12-07 16:59:22","JARDIN PLAZA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Datáfono","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260004500",""],
 ["2026-12-07 16:57:36","CEIBA 2","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006331",""],
 ["2026-12-07 16:54:22","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005292",""],
 ["2026-12-07 16:45:16","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Cuota cambiada","20260005291",""],
