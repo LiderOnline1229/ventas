@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-07 14:15:28","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","Kely xiomara pastran mora","pagado","","20260005039",""],
+SABANA_MES['2026-12'] = [["2026-12-07 14:26:43","SAN PIO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","emilia gomez","pagado","Primera cuota de siempre","20260005198",""],
+["2026-12-07 14:25:13","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","Kely xiomara pastran mora","pagado","","20260005041",""],
+["2026-12-07 14:23:12","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","DANICA ANDREA GARCIA MONTERO","pagado","","20260005040",""],
+["2026-12-07 14:22:38","JARDIN PLAZA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","DANIMAR  MONCADA","pagado","Primera cuota de siempre","20260004495",""],
+["2026-12-07 14:15:28","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","Kely xiomara pastran mora","pagado","","20260005039",""],
 ["2026-12-07 14:15:18","SAN PIO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",79600,"Tarjeta","juan ortiz","pagado","Cuota renovada","20260005197",""],
 ["2026-12-07 14:06:07","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005276",""],
 ["2026-12-07 14:05:39","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005275",""],
