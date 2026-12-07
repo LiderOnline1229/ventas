@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-07 14:26:43","SAN PIO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","emilia gomez","pagado","Primera cuota de siempre","20260005198",""],
+SABANA_MES['2026-12'] = [["2026-12-07 14:30:18","JARDIN PLAZA","Cuota","Plan Bimestre 2026",180000,"Otro","DANIMAR  MONCADA","pagado","Cuota cambiada","20260004496",""],
+["2026-12-07 14:30:06","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260005277",""],
+["2026-12-07 14:26:43","SAN PIO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","emilia gomez","pagado","Primera cuota de siempre","20260005198",""],
 ["2026-12-07 14:25:13","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","Kely xiomara pastran mora","pagado","","20260005041",""],
 ["2026-12-07 14:23:12","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","DANICA ANDREA GARCIA MONTERO","pagado","","20260005040",""],
 ["2026-12-07 14:22:38","JARDIN PLAZA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","DANIMAR  MONCADA","pagado","Primera cuota de siempre","20260004495",""],
