@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-07 11:00:09","DE LA CUESTA","Cuota","PLAN DUO TRIMESTRE 2026 + 2 MESES OBSEQUIO",380000,"Datáfono","OSCAR M ALBARRACIN","pagado","Primera cuota de siempre","20260005273",""],
+SABANA_MES['2026-12'] = [["2026-12-07 11:15:48","CEIBA 2","Cuota","Plan Vuelve a Entrenar $49900 (No vender)",99900,"Tarjeta","","pagado","Cuota renovada","20260006310",""],
+["2026-12-07 11:15:13","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","ANA MARIA FLOREZ","pagado","","20260005031",""],
+["2026-12-07 11:15:03","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260006309",""],
+["2026-12-07 11:12:50","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Cuota renovada","20260004490",""],
+["2026-12-07 11:06:19","PARQUE CENTRAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","ANDREA GOMEZ URIBE","pagado","Primera cuota de siempre","20260002591",""],
+["2026-12-07 11:04:11","PROVENZA","Cuota","PLAN DUO TRIMESTRE 2026 + 2 MESES OBSEQUIO",380000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260003213",""],
+["2026-12-07 11:01:15","PRADO","Cuota","PLAN DUO TRIMESTRE 2026 + 2 MESES OBSEQUIO",380000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004224",""],
+["2026-12-07 11:00:09","DE LA CUESTA","Cuota","PLAN DUO TRIMESTRE 2026 + 2 MESES OBSEQUIO",380000,"Datáfono","OSCAR M ALBARRACIN","pagado","Primera cuota de siempre","20260005273",""],
 ["2026-12-07 10:57:56","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260005192",""],
 ["2026-12-07 10:55:12","DE LA CUESTA","Cuota","PLAN DUO TRIMESTRE 2026 + 2 MESES OBSEQUIO",380000,"Datáfono","OSCAR M ALBARRACIN","pagado","Primera cuota de siempre","20260005272",""],
 ["2026-12-07 10:54:38","SAN PIO","Cuota","PLAN MENSUAL",165000,"Datáfono","GABRIELA BALLESTEROS SANTOS","pagado","Primera cuota de siempre","20260005191",""],
