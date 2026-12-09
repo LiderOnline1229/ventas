@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-09 10:57:57","DE LA CUESTA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Transferencia","OSCAR M ALBARRACIN","pagado","Cuota cambiada","20260005307",""],
+SABANA_MES['2026-12'] = [["2026-12-09 11:32:55","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Victor Garcia","pagado","Primera cuota de siempre","20260004278",""],
+["2026-12-09 11:30:43","PROVENZA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Transferencia","GABRIELA BALLESTEROS SANTOS","pagado","Primera cuota de siempre","20260003235",""],
+["2026-12-09 11:27:56","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260005308",""],
+["2026-12-09 11:26:02","PRADO","Bono de espacio","Tiquetera 14",114000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004277",""],
+["2026-12-09 11:16:06","BOULEVARD","Cuota","Plan mes corporativo CERRADO- 85",85000,"Transferencia","MICHELL ANDREA GELVEZ ARIAS","pagado","Cuota renovada","20260005053",""],
+["2026-12-09 11:09:20","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Alejandra Alvarez","pagado","Primera cuota de siempre","20260004276",""],
+["2026-12-09 10:57:57","DE LA CUESTA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Transferencia","OSCAR M ALBARRACIN","pagado","Cuota cambiada","20260005307",""],
 ["2026-12-09 10:54:23","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","LAURA SOFIA DÍAZ MOGOLLÓN","pagado","Primera cuota de siempre","20260006361",""],
 ["2026-12-09 10:53:20","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","SAMUEL ALEJANDRO DÍAZ MOGOLLON","pagado","Primera cuota de siempre","20260006360",""],
 ["2026-12-09 10:38:30","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005306",""],
