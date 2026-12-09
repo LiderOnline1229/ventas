@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-09 11:32:55","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Victor Garcia","pagado","Primera cuota de siempre","20260004278",""],
+SABANA_MES['2026-12'] = [["2026-12-09 11:35:28","BOULEVARD","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","Primera cuota de siempre","20260005054",""],
+["2026-12-09 11:35:18","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260005309",""],
+["2026-12-09 11:35:03","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006362",""],
+["2026-12-09 11:32:55","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Victor Garcia","pagado","Primera cuota de siempre","20260004278",""],
 ["2026-12-09 11:30:43","PROVENZA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Transferencia","GABRIELA BALLESTEROS SANTOS","pagado","Primera cuota de siempre","20260003235",""],
 ["2026-12-09 11:27:56","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260005308",""],
 ["2026-12-09 11:26:02","PRADO","Bono de espacio","Tiquetera 14",114000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004277",""],
