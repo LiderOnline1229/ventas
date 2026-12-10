@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-10 10:54:00","CAÑAVERAL","Bono de espacio","ACCESS DAY",0,"Gratis","NANCY MARCELA PELAYO AMADO","pagado","","20260002738",""],
+SABANA_MES['2026-12'] = [["2026-12-10 11:08:24","JARDIN PLAZA","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260004543",""],
+["2026-12-10 11:07:50","JARDIN PLAZA","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260004542",""],
+["2026-12-10 11:07:25","JARDIN PLAZA","Cuota","PLAN DUO TRIMESTRE 2026 + 2 MESES OBSEQUIO",380000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260004541",""],
+["2026-12-10 11:00:55","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005079",""],
+["2026-12-10 10:54:00","CAÑAVERAL","Bono de espacio","ACCESS DAY",0,"Gratis","NANCY MARCELA PELAYO AMADO","pagado","","20260002738",""],
 ["2026-12-10 10:50:25","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Efectivo","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","","20260004540",""],
 ["2026-12-10 10:46:41","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Efectivo","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","","20260004539",""],
 ["2026-12-10 10:45:53","CEIBA 2","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006398",""],
