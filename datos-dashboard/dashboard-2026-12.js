@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-10 16:53:53","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIBETH URIBE","pagado","","20260005346",""],
+SABANA_MES['2026-12'] = [["2026-12-10 17:14:34","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260006415",""],
+["2026-12-10 17:14:18","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260006414",""],
+["2026-12-10 17:10:52","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","Marlon Stiven Gelves Carrillo","pagado","","20260005250",""],
+["2026-12-10 17:05:49","CIUDADELA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Efectivo","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260003686",""],
+["2026-12-10 17:02:16","CIUDADELA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260003685",""],
+["2026-12-10 16:53:53","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIBETH URIBE","pagado","","20260005346",""],
 ["2026-12-10 16:47:55","PRADO","Cuota","Plan Bimestre 2026",180000,"Efectivo","JHON ALEXANDER GUARIN CORREDOR","pagado","Cuota renovada","20260004334",""],
 ["2026-12-10 16:47:27","CIUDADELA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260003684",""],
 ["2026-12-10 16:46:24","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Primera cuota de siempre","20260005094",""],
