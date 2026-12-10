@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-10 12:54:11","CEIBA 2","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260006404",""],
+SABANA_MES['2026-12'] = [["2026-12-10 13:12:46","CIUDADELA","Cuota","PLAN BASICO MENSUAL ESTUDIANTES",59700,"Tarjeta","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260003683",""],
+["2026-12-10 12:54:11","CEIBA 2","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260006404",""],
 ["2026-12-10 12:48:54","CAÑAVERAL","Bono de espacio","ACCESS DAY",0,"Gratis","NANCY MARCELA PELAYO AMADO","pagado","","20260002741",""],
 ["2026-12-10 12:46:28","BOULEVARD","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","Kely xiomara pastran mora","pagado","Primera cuota de siempre","20260005082",""],
 ["2026-12-10 12:41:56","PARQUE CENTRAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","Gerson Andres Triana Romero","pagado","Primera cuota de siempre","20260002624",""],
