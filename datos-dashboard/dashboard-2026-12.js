@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-10 07:56:23","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","NANCY MARCELA PELAYO AMADO","pagado","Primera cuota de siempre","20260005336",""],
+SABANA_MES['2026-12'] = [["2026-12-10 08:55:55","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005338",""],
+["2026-12-10 08:30:08","DE LA CUESTA","Cuota","Plan Easy Web $89000 (No vender)",89000,"Tarjeta","","pagado","Cuota renovada","20260005337",""],
+["2026-12-10 08:27:05","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","","20260004537",""],
+["2026-12-10 08:24:17","BOULEVARD","Cuota","Plan semestre corporativo",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260005077",""],
+["2026-12-10 08:07:45","JARDIN PLAZA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260004536",""],
+["2026-12-10 07:56:23","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","NANCY MARCELA PELAYO AMADO","pagado","Primera cuota de siempre","20260005336",""],
 ["2026-12-10 07:28:02","CIUDADELA","Bono de espacio","Tiquetera 14",114000,"Transferencia","JOHAN ANDRE SERNA VELASCO","pagado","","20260003680",""],
 ["2026-12-10 06:59:17","PRADO","Cuota","PLAN DUO TRIMESTRE 2026 + 2 MESES OBSEQUIO",380000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","Cuota cambiada","20260004312",""],
 ["2026-12-10 06:58:27","PRADO","Cuota","PLAN DUO TRIMESTRE 2026 + 2 MESES OBSEQUIO",380000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004311",""],
