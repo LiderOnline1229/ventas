@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-10 08:55:55","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005338",""],
+SABANA_MES['2026-12'] = [["2026-12-10 09:45:21","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260006397",""],
+["2026-12-10 09:13:49","CEIBA 2","Bono de espacio","Tiquetera 8",84000,"Transferencia","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","","20260006396",""],
+["2026-12-10 09:12:29","BOULEVARD","Cuota","Plan Bimestre 2026",180000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005078",""],
+["2026-12-10 09:02:04","CAÑAVERAL","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002737",""],
+["2026-12-10 08:55:55","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005338",""],
 ["2026-12-10 08:30:08","DE LA CUESTA","Cuota","Plan Easy Web $89000 (No vender)",89000,"Tarjeta","","pagado","Cuota renovada","20260005337",""],
 ["2026-12-10 08:27:05","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","","20260004537",""],
 ["2026-12-10 08:24:17","BOULEVARD","Cuota","Plan semestre corporativo",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260005077",""],
