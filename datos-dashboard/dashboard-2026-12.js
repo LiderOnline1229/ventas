@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-11 15:18:31","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","SARA SOFIA URIBE BRAVO","pagado","","20260005263",""],
+SABANA_MES['2026-12'] = [["2026-12-11 15:24:17","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260005112",""],
+["2026-12-11 15:22:56","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260004351",""],
+["2026-12-11 15:18:31","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","SARA SOFIA URIBE BRAVO","pagado","","20260005263",""],
 ["2026-12-11 15:09:43","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","MICHELL ANDREA GELVEZ ARIAS","pagado","","20260005111",""],
 ["2026-12-11 15:00:04","CIUDADELA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260003700",""],
 ["2026-12-11 14:59:10","BOULEVARD","Cuota","PLAN BASICO MENSUAL CAMBIO TARJETA",79600,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260005110",""],
