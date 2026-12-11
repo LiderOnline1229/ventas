@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-11 15:00:04","CIUDADELA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260003700",""],
+SABANA_MES['2026-12'] = [["2026-12-11 15:18:31","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","SARA SOFIA URIBE BRAVO","pagado","","20260005263",""],
+["2026-12-11 15:09:43","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","MICHELL ANDREA GELVEZ ARIAS","pagado","","20260005111",""],
+["2026-12-11 15:00:04","CIUDADELA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260003700",""],
 ["2026-12-11 14:59:10","BOULEVARD","Cuota","PLAN BASICO MENSUAL CAMBIO TARJETA",79600,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260005110",""],
 ["2026-12-11 14:49:06","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","SARA SOFIA URIBE BRAVO","pagado","Primera cuota de siempre","20260005262",""],
 ["2026-12-11 14:32:21","CEIBA 2","Cuota","Plan Bimestre 2026",180000,"Datáfono","Yender Edgardo Ropero León","pagado","Cuota cambiada","20260006440",""],
