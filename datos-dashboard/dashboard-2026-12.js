@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-11 12:58:54","CAÑAVERAL","Bono servicio profesional","Valoracion Deportologo",149000,"Transferencia","ALIN JAMALITH TARAZONA CARVAJAL","pagado","","20260002750",""],
+SABANA_MES['2026-12'] = [["2026-12-11 13:20:37","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260006439",""],
+["2026-12-11 13:12:33","CAÑAVERAL","Bono de espacio","ACCESS DAY",0,"Gratis","NANCY MARCELA PELAYO AMADO","pagado","","20260002751",""],
+["2026-12-11 13:06:55","PRADO","Cuota","Plan Bimestre 2026",180000,"Datáfono","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260004349",""],
+["2026-12-11 13:00:10","SAN PIO","Cuota","PLAN BASICO MENSUAL CAMBIO TARJETA",79600,"Tarjeta","","pagado","Cuota renovada","20260005261",""],
+["2026-12-11 12:58:54","CAÑAVERAL","Bono servicio profesional","Valoracion Deportologo",149000,"Transferencia","ALIN JAMALITH TARAZONA CARVAJAL","pagado","","20260002750",""],
 ["2026-12-11 12:56:05","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Kely xiomara pastran mora","pagado","","20260005364",""],
 ["2026-12-11 12:49:38","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Cuota cambiada","20260005363",""],
 ["2026-12-11 12:36:48","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Kely xiomara pastran mora","pagado","","20260005362",""],
