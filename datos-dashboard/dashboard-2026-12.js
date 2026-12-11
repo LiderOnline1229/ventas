@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-11 18:03:57","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005371",""],
+SABANA_MES['2026-12'] = [["2026-12-11 18:22:06","CIUDADELA","Bono de espacio","Tiquetera 14",114000,"Transferencia","ALIN JAMALITH TARAZONA CARVAJAL","pagado","","20260003706",""],
+["2026-12-11 18:12:29","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005373",""],
+["2026-12-11 18:10:21","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260005120",""],
+["2026-12-11 18:10:20","DE LA CUESTA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005372",""],
+["2026-12-11 18:10:10","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006448",""],
+["2026-12-11 18:05:22","PARQUE CENTRAL","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260002644",""],
+["2026-12-11 18:03:57","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005371",""],
 ["2026-12-11 18:02:39","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005370",""],
 ["2026-12-11 17:58:21","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","ALIN JAMALITH TARAZONA CARVAJAL","pagado","Primera cuota de siempre","20260003705",""],
 ["2026-12-11 17:51:45","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","JHON ALEXANDER GUARIN CORREDOR","pagado","Cuota cambiada","20260005269",""],
