@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-12 18:26:05","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260004368",""],
+SABANA_MES['2026-12'] = [["2026-12-12 18:51:21","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota renovada","20260006474",""],
+["2026-12-12 18:48:36","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",-690000,"Transferencia","Yender Edgardo Ropero León","devolución","Cuota renovada","20260006473","20260006472 - 12/12/2026"],
+["2026-12-12 18:43:55","DE LA CUESTA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005392",""],
+["2026-12-12 18:36:36","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota cambiada","20260006472",""],
+["2026-12-12 18:26:05","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260004368",""],
 ["2026-12-12 18:24:27","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260004367",""],
 ["2026-12-12 17:44:37","CIUDADELA","Bono servicio profesional","Valoracion Deportologo",149000,"Transferencia","ALIN JAMALITH TARAZONA CARVAJAL","pagado","","20260003713",""],
 ["2026-12-12 17:40:04","JARDIN PLAZA","Cuota","PLAN MENSUAL",165000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260004585",""],
