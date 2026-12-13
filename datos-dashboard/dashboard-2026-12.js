@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-13 17:05:30","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota cambiada","20260006490",""],
+SABANA_MES['2026-12'] = [["2026-12-13 18:25:04","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Cuota cambiada","20260003719",""],
+["2026-12-13 18:21:26","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Ana Hernandez","pagado","Primera cuota de siempre","20260004383",""],
+["2026-12-13 18:20:03","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Carlos Perez","pagado","Primera cuota de siempre","20260004382",""],
+["2026-12-13 18:13:41","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Alejandro Perez","pagado","Primera cuota de siempre","20260004381",""],
+["2026-12-13 17:05:30","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota cambiada","20260006490",""],
 ["2026-12-13 16:47:39","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006489",""],
 ["2026-12-13 15:19:31","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Paola Lopez","pagado","Primera cuota de siempre","20260004380",""],
 ["2026-12-13 14:59:13","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Pedro Martinez","pagado","Primera cuota de siempre","20260004379",""],
