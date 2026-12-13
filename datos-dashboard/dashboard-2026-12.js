@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-12 18:51:21","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota renovada","20260006474",""],
+SABANA_MES['2026-12'] = [["2026-12-12 20:07:47","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Valentina Vargas","pagado","Primera cuota de siempre","20260004369",""],
+["2026-12-12 19:15:21","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006475",""],
+["2026-12-12 18:51:21","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota renovada","20260006474",""],
 ["2026-12-12 18:48:36","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",-690000,"Transferencia","Yender Edgardo Ropero León","devolución","Cuota renovada","20260006473","20260006472 - 12/12/2026"],
 ["2026-12-12 18:43:55","DE LA CUESTA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005392",""],
 ["2026-12-12 18:36:36","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota cambiada","20260006472",""],
