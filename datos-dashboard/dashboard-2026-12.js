@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-13 14:08:25","PROVENZA","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Cuota cambiada","20260003272",""],
+SABANA_MES['2026-12'] = [["2026-12-13 14:59:13","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Pedro Martinez","pagado","Primera cuota de siempre","20260004379",""],
+["2026-12-13 14:37:27","BOULEVARD","Cuota","PLAN TRIMESTRE 2026 + 2 OBSEQUIO BOT",380000,"Tarjeta","Joseph Fernando Villamizar Vargas","pagado","Primera cuota de siempre","20260005147",""],
+["2026-12-13 14:30:53","PARQUE CENTRAL","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Otro","MARCELA GOMEZ","pagado","Cuota cambiada","20260002662",""],
+["2026-12-13 14:20:06","PARQUE CENTRAL","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Otro","MARCELA GOMEZ","pagado","Cuota cambiada","20260002661",""],
+["2026-12-13 14:08:25","PROVENZA","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Cuota cambiada","20260003272",""],
 ["2026-12-13 13:59:14","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","MARCELA GOMEZ","pagado","Primera cuota de siempre","20260002660",""],
 ["2026-12-13 13:52:54","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","MARCELA GOMEZ","pagado","Primera cuota de siempre","20260002659",""],
 ["2026-12-13 13:48:00","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","MARCELA GOMEZ","pagado","Primera cuota de siempre","20260002658",""],
