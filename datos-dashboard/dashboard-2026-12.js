@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-13 14:59:13","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Pedro Martinez","pagado","Primera cuota de siempre","20260004379",""],
+SABANA_MES['2026-12'] = [["2026-12-13 16:47:39","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006489",""],
+["2026-12-13 15:19:31","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Paola Lopez","pagado","Primera cuota de siempre","20260004380",""],
+["2026-12-13 14:59:13","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Pedro Martinez","pagado","Primera cuota de siempre","20260004379",""],
 ["2026-12-13 14:37:27","BOULEVARD","Cuota","PLAN TRIMESTRE 2026 + 2 OBSEQUIO BOT",380000,"Tarjeta","Joseph Fernando Villamizar Vargas","pagado","Primera cuota de siempre","20260005147",""],
 ["2026-12-13 14:30:53","PARQUE CENTRAL","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Otro","MARCELA GOMEZ","pagado","Cuota cambiada","20260002662",""],
 ["2026-12-13 14:20:06","PARQUE CENTRAL","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Otro","MARCELA GOMEZ","pagado","Cuota cambiada","20260002661",""],
