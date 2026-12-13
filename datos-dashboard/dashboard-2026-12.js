@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-13 12:59:27","JARDIN PLAZA","Cuota","Plan mes corporativo - 99 ABIERTO",99000,"Otro","DANIMAR  MONCADA","pagado","Primera cuota de siempre","20260004593",""],
+SABANA_MES['2026-12'] = [["2026-12-13 14:08:25","PROVENZA","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Cuota cambiada","20260003272",""],
+["2026-12-13 13:59:14","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","MARCELA GOMEZ","pagado","Primera cuota de siempre","20260002660",""],
+["2026-12-13 13:52:54","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","MARCELA GOMEZ","pagado","Primera cuota de siempre","20260002659",""],
+["2026-12-13 13:48:00","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","MARCELA GOMEZ","pagado","Primera cuota de siempre","20260002658",""],
+["2026-12-13 12:59:27","JARDIN PLAZA","Cuota","Plan mes corporativo - 99 ABIERTO",99000,"Otro","DANIMAR  MONCADA","pagado","Primera cuota de siempre","20260004593",""],
 ["2026-12-13 12:52:33","JARDIN PLAZA","Cuota","Plan mes corporativo - 99 ABIERTO",99000,"Otro","DANIMAR  MONCADA","pagado","Primera cuota de siempre","20260004592",""],
 ["2026-12-13 12:47:55","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005287",""],
 ["2026-12-13 12:38:43","PROVENZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JORGE  IVAN VALDE","pagado","Primera cuota de siempre","20260003271",""],
