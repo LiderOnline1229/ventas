@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-14 05:26:24","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260006493",""],
+SABANA_MES['2026-12'] = [["2026-12-14 07:49:17","PROVENZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","GABRIELA BALLESTEROS SANTOS","pagado","Primera cuota de siempre","20260003275",""],
+["2026-12-14 07:24:21","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004389",""],
+["2026-12-14 07:23:36","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004388",""],
+["2026-12-14 07:22:21","JARDIN PLAZA","Bono de espacio","ACCESS DAY",0,"Gratis","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","","20260004598",""],
+["2026-12-14 07:13:25","CIUDADELA","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Datáfono","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260003725",""],
+["2026-12-14 05:26:24","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260006493",""],
 ["2026-12-14 00:33:22","SAN PIO","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260005288",""],
 ["2026-12-14 00:33:22","PROVENZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260003274",""],
 ["2026-12-14 00:33:22","PROVENZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260003273",""],
