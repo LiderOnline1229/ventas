@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-14 16:50:52","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","MICHELL ANDREA GELVEZ ARIAS","pagado","","20260005169",""],
+SABANA_MES['2026-12'] = [["2026-12-14 17:02:05","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Cuota cambiada","20260005308",""],
+["2026-12-14 16:50:52","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","MICHELL ANDREA GELVEZ ARIAS","pagado","","20260005169",""],
 ["2026-12-14 16:49:05","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Cuota renovada","20260004615",""],
 ["2026-12-14 16:46:50","DE LA CUESTA","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Cuota cambiada","20260005417",""],
 ["2026-12-14 16:43:01","SAN PIO","Cuota","PLAN MENSUAL",165000,"Efectivo","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260005307",""],
