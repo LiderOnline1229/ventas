@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-14 15:53:19","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota cambiada","20260005414",""],
+SABANA_MES['2026-12'] = [["2026-12-14 15:58:46","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","Thomas Sanchez","pagado","Cuota cambiada","20260005415",""],
+["2026-12-14 15:58:31","CIUDADELA","Bono de espacio","ACCESS DAY",0,"Gratis","Elkin Daniel Gil Castañeda","pagado","","20260003735",""],
+["2026-12-14 15:53:19","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota cambiada","20260005414",""],
 ["2026-12-14 15:49:08","PROVENZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260003283",""],
 ["2026-12-14 15:45:47","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Cuota cambiada","20260005166",""],
 ["2026-12-14 15:45:17","CEIBA 2","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Datáfono","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Cuota cambiada","20260006513",""],
