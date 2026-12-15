@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-15 07:57:56","SAN PIO","Bono servicio profesional","Entrenamiento semi personalizado 12 sesiones",390000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260005326",""],
+SABANA_MES['2026-12'] = [["2026-12-15 08:56:34","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","NATALIA ANDREA RANGEL TORRA","pagado","Cuota cambiada","20260004411",""],
+["2026-12-15 08:50:16","DE LA CUESTA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","OSCAR M ALBARRACIN","pagado","Primera cuota de siempre","20260005432",""],
+["2026-12-15 08:46:30","CIUDADELA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","Mónica Suarez A.","pagado","Cuota cambiada","20260003757",""],
+["2026-12-15 08:45:48","SAN PIO","Cuota","PLAN MENSUAL",165000,"Efectivo","Gerson Andres Triana Romero","pagado","Primera cuota de siempre","20260005327",""],
+["2026-12-15 08:45:08","CIUDADELA","Bono de espacio","MEMBRESIA 2026",0,"Gratis","TATIANA CAROLINA ORDUZ GOMEZ","devolución","","20260003756","20260003740 - 14/12/2026"],
+["2026-12-15 08:33:55","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260006538",""],
+["2026-12-15 08:28:59","DE LA CUESTA","Bono de espacio","Tiquetera 8",84000,"Datáfono","OSCAR M ALBARRACIN","pagado","","20260005431",""],
+["2026-12-15 07:57:56","SAN PIO","Bono servicio profesional","Entrenamiento semi personalizado 12 sesiones",390000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260005326",""],
 ["2026-12-15 07:47:48","CIUDADELA","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","JOHAN ANDRE SERNA VELASCO","pagado","Cuota cambiada","20260003755",""],
 ["2026-12-15 07:39:57","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Gerson Andres Triana Romero","pagado","Cuota cambiada","20260005325",""],
 ["2026-12-15 07:39:31","DE LA CUESTA","Cuota","PLAN COMFENALCO CATEGORIA A",63400,"Tarjeta","Jorge arenas","pagado","Primera cuota de siempre","20260005430",""],
