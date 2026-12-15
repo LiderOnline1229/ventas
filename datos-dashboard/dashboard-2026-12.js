@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-15 16:57:38","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005454",""],
+SABANA_MES['2026-12'] = [["2026-12-15 17:12:47","CIUDADELA","Cuota","Plan Bimestre 2026",180000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260003767",""],
+["2026-12-15 17:08:50","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","DANIMAR  MONCADA","pagado","Cuota cambiada","20260004642",""],
+["2026-12-15 17:02:22","PROVENZA","Cuota","Plan Bimestre 2026",180000,"Transferencia","GABRIELA BALLESTEROS SANTOS","pagado","Cuota cambiada","20260003298",""],
+["2026-12-15 17:01:35","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005339",""],
+["2026-12-15 17:00:43","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","SARA SOFIA URIBE BRAVO","pagado","Primera cuota de siempre","20260005338",""],
+["2026-12-15 16:57:38","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005454",""],
 ["2026-12-15 16:56:29","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","Primera cuota de siempre","20260005212",""],
 ["2026-12-15 16:53:30","DE LA CUESTA","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Datáfono","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005453",""],
 ["2026-12-15 16:52:44","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260005211",""],
