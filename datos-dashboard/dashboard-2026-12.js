@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-15 15:33:50","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","SARA SOFIA URIBE BRAVO","pagado","Cuota cambiada","20260005336",""],
+SABANA_MES['2026-12'] = [["2026-12-15 15:39:47","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002689",""],
+["2026-12-15 15:37:58","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260005206",""],
+["2026-12-15 15:35:04","CIUDADELA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260003763",""],
+["2026-12-15 15:33:50","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","SARA SOFIA URIBE BRAVO","pagado","Cuota cambiada","20260005336",""],
 ["2026-12-15 15:33:47","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIBETH URIBE","pagado","","20260004420",""],
 ["2026-12-15 15:33:03","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","MICHELL ANDREA GELVEZ ARIAS","pagado","Primera cuota de siempre","20260005205",""],
 ["2026-12-15 15:04:23","CAÑAVERAL","Bono de espacio","tiquetera 14",114000,"Datáfono","JHON ALEXANDER GUARIN CORREDOR","pagado","","20260002773",""],
