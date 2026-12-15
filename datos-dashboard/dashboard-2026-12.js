@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-15 12:42:19","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006543",""],
+SABANA_MES['2026-12'] = [["2026-12-15 13:37:04","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260005198",""],
+["2026-12-15 13:34:35","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",80000,"Transferencia","JULIAN LEONARDO RUEDA LEON","pagado","Cuota renovada","20260003760",""],
+["2026-12-15 13:34:25","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",300000,"Datáfono","JULIAN LEONARDO RUEDA LEON","pagado","Primera cuota de siempre","20260003759",""],
+["2026-12-15 13:28:24","PARQUE CENTRAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002688",""],
+["2026-12-15 13:21:03","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","SARA SOFIA URIBE BRAVO","pagado","Primera cuota de siempre","20260005334",""],
+["2026-12-15 13:12:00","CAÑAVERAL","Bono servicio profesional","Entrenamiento personalizado 12 sesiones",490000,"Transferencia","JHON ALEXANDER GUARIN CORREDOR","pagado","","20260002771",""],
+["2026-12-15 13:03:19","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","KAREN DANIELA CASTILLO SUAREZ","pagado","","20260005333",""],
+["2026-12-15 12:42:19","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006543",""],
 ["2026-12-15 12:22:40","JARDIN PLAZA","Cuota","PLAN MENSUAL",165000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260004638",""],
 ["2026-12-15 12:19:47","CAÑAVERAL","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260002770",""],
 ["2026-12-15 12:16:17","SAN PIO","Cuota","Plan Vuelve a Entrenar  $9900 (No vender)",89900,"Tarjeta","","pagado","Cuota renovada","20260005332",""],
