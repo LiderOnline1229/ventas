@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-16 16:59:23","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Elkin Daniel Gil Castañeda","pagado","Primera cuota de siempre","20260003790",""],
+SABANA_MES['2026-12'] = [["2026-12-16 17:00:55","DE LA CUESTA","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005477",""],
+["2026-12-16 16:59:23","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Elkin Daniel Gil Castañeda","pagado","Primera cuota de siempre","20260003790",""],
 ["2026-12-16 16:55:19","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota cambiada","20260005476",""],
 ["2026-12-16 16:54:38","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","NATALIA ANDREA RANGEL TORRA","pagado","Cuota cambiada","20260004452",""],
 ["2026-12-16 16:51:14","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Daniel Alexander Rangel Vera","pagado","Cuota cambiada","20260002793",""],
