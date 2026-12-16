@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-16 14:59:54","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Diego Ramirez","pagado","Primera cuota de siempre","20260004446",""],
+SABANA_MES['2026-12'] = [["2026-12-16 15:18:00","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Kely xiomara pastran mora","pagado","Primera cuota de siempre","20260005236",""],
+["2026-12-16 15:17:43","SAN PIO","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260005365",""],
+["2026-12-16 15:13:01","CEIBA 2","Cuota","Plan mes corporativo - 99 ABIERTO",99000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260006569",""],
+["2026-12-16 15:09:16","JARDIN PLAZA","Bono de espacio","ACCESS DAY",0,"Gratis","DANICA ANDREA GARCIA MONTERO","pagado","","20260004655",""],
+["2026-12-16 15:07:01","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","DANICA ANDREA GARCIA MONTERO","pagado","","20260005235",""],
+["2026-12-16 15:03:07","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Oscar Ruiz","pagado","Primera cuota de siempre","20260004447",""],
+["2026-12-16 15:02:06","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Gerson Andres Triana Romero","pagado","Primera cuota de siempre","20260005364",""],
+["2026-12-16 14:59:54","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Diego Ramirez","pagado","Primera cuota de siempre","20260004446",""],
 ["2026-12-16 14:55:05","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Jhonatan Andrés Garcés Arias","pagado","Primera cuota de siempre","20260005473",""],
 ["2026-12-16 14:46:01","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260004654",""],
 ["2026-12-16 14:45:42","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260004653",""],
