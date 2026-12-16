@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-16 13:05:17","CEIBA 2","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Datáfono","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006567",""],
+SABANA_MES['2026-12'] = [["2026-12-16 14:00:07","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260004651",""],
+["2026-12-16 13:56:49","DE LA CUESTA","Cuota","Plan Bimestre 2026",180000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Cuota renovada","20260005472",""],
+["2026-12-16 13:53:54","CAÑAVERAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",-650000,"Transferencia","MARIA ALEJANDRA SERRANO GOMEZ","devolución","Cuota renovada","20260002790","20260002785 - 16/12/2026"],
+["2026-12-16 13:44:35","CIUDADELA","Cuota","Plan Bimestre 2026",180000,"Efectivo","JOHAN ANDRE SERNA VELASCO","pagado","Cuota renovada","20260003787",""],
+["2026-12-16 13:30:39","PROVENZA","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","Yamile Andrea Méndez Cabrera","pagado","","20260003312",""],
+["2026-12-16 13:26:10","PROVENZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","ANDREA GOMEZ URIBE","pagado","Primera cuota de siempre","20260003311",""],
+["2026-12-16 13:05:17","CEIBA 2","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Datáfono","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006567",""],
 ["2026-12-16 13:03:42","BOULEVARD","Cuota","Plan Trimestre Corporativo",271250,"Transferencia","LILIANA SUAREZ","pagado","Cuota cambiada","20260005234",""],
 ["2026-12-16 13:03:32","CEIBA 2","Cuota","Plan Trimestre Corporativo",271250,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006566",""],
 ["2026-12-16 12:58:28","BOULEVARD","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005233",""],
