@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-16 12:58:28","BOULEVARD","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005233",""],
+SABANA_MES['2026-12'] = [["2026-12-16 13:05:17","CEIBA 2","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Datáfono","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006567",""],
+["2026-12-16 13:03:42","BOULEVARD","Cuota","Plan Trimestre Corporativo",271250,"Transferencia","LILIANA SUAREZ","pagado","Cuota cambiada","20260005234",""],
+["2026-12-16 13:03:32","CEIBA 2","Cuota","Plan Trimestre Corporativo",271250,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006566",""],
+["2026-12-16 12:58:28","BOULEVARD","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005233",""],
 ["2026-12-16 12:56:51","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260005360",""],
 ["2026-12-16 12:54:12","BOULEVARD","Cuota","Plan Bimestre 2026",180000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005232",""],
 ["2026-12-16 12:49:00","DE LA CUESTA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","LILIBETH URIBE","pagado","Cuota cambiada","20260005471",""],
