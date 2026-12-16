@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-16 16:36:27","BOULEVARD","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005241",""],
+SABANA_MES['2026-12'] = [["2026-12-16 16:59:23","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Elkin Daniel Gil Castañeda","pagado","Primera cuota de siempre","20260003790",""],
+["2026-12-16 16:55:19","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota cambiada","20260005476",""],
+["2026-12-16 16:54:38","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","NATALIA ANDREA RANGEL TORRA","pagado","Cuota cambiada","20260004452",""],
+["2026-12-16 16:51:14","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Daniel Alexander Rangel Vera","pagado","Cuota cambiada","20260002793",""],
+["2026-12-16 16:45:16","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","NATALIA ANDREA RANGEL TORRA","pagado","Cuota cambiada","20260004451",""],
+["2026-12-16 16:37:46","SAN PIO","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","ANA MARIA FLOREZ","pagado","Primera cuota de siempre","20260005366",""],
+["2026-12-16 16:36:27","BOULEVARD","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005241",""],
 ["2026-12-16 16:36:01","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006573",""],
 ["2026-12-16 16:32:58","CAÑAVERAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Otro","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002792",""],
 ["2026-12-16 16:29:14","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006572",""],
