@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-17 07:29:17","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","RAÚL ANTONIO CORDERO VILLAMIZAR","pagado","Primera cuota de siempre","20260005372",""],
+SABANA_MES['2026-12'] = [["2026-12-17 09:00:08","PARQUE CENTRAL","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260002709",""],
+["2026-12-17 08:52:35","CAÑAVERAL","Bono de espacio","ACCESS DAY",0,"Gratis","ANA MARIA FLOREZ","pagado","","20260002800",""],
+["2026-12-17 08:29:49","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","CLAUDIA PAOLA NIETO DURAN","pagado","Primera cuota de siempre","20260006591",""],
+["2026-12-17 07:29:17","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","RAÚL ANTONIO CORDERO VILLAMIZAR","pagado","Primera cuota de siempre","20260005372",""],
 ["2026-12-17 07:25:05","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260006590",""],
 ["2026-12-17 07:12:58","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260006589",""],
 ["2026-12-17 07:10:25","PROVENZA","Cuota","PLAN TRIMESTRAL 2026 + 2 MESES OBSEQUIO",409000,"Transferencia","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260003318",""],
