@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-17 16:52:28","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005263",""],
+SABANA_MES['2026-12'] = [["2026-12-17 16:56:41","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Oscar Moreno","pagado","Primera cuota de siempre","20260004486",""],
+["2026-12-17 16:52:28","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005263",""],
 ["2026-12-17 16:45:02","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004672",""],
 ["2026-12-17 16:40:49","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260006603",""],
 ["2026-12-17 16:36:12","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",-59700,"Tarjeta","Oscar Diaz","devolución","Cuota renovada","20260004485","20260004468 - 17/12/2026"],
