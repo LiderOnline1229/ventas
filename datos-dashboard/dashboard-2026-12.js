@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-17 14:29:10","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","ISABELLA ALEJANDRA CALLES NIETO","pagado","Primera cuota de siempre","20260006597",""],
+SABANA_MES['2026-12'] = [["2026-12-17 14:47:52","PARQUE CENTRAL","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ANDREA GOMEZ URIBE","pagado","","20260002713",""],
+["2026-12-17 14:38:20","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004476",""],
+["2026-12-17 14:33:47","PRADO","Cuota","PLAN MES A MES Debito  automatico",165000,"Tarjeta","María José Arenas Almeida","pagado","Primera cuota de siempre","20260004475",""],
+["2026-12-17 14:29:10","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","ISABELLA ALEJANDRA CALLES NIETO","pagado","Primera cuota de siempre","20260006597",""],
 ["2026-12-17 14:24:00","BOULEVARD","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","ANA MARIA FLOREZ","pagado","Primera cuota de siempre","20260005258",""],
 ["2026-12-17 14:21:54","BOULEVARD","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","ANA MARIA FLOREZ","pagado","Primera cuota de siempre","20260005257",""],
 ["2026-12-17 14:16:43","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005378",""],
