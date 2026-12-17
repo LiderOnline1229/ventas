@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-17 13:59:37","JARDIN PLAZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260004671",""],
+SABANA_MES['2026-12'] = [["2026-12-17 14:29:10","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","ISABELLA ALEJANDRA CALLES NIETO","pagado","Primera cuota de siempre","20260006597",""],
+["2026-12-17 14:24:00","BOULEVARD","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","ANA MARIA FLOREZ","pagado","Primera cuota de siempre","20260005258",""],
+["2026-12-17 14:21:54","BOULEVARD","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","ANA MARIA FLOREZ","pagado","Primera cuota de siempre","20260005257",""],
+["2026-12-17 14:16:43","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005378",""],
+["2026-12-17 14:15:31","CAÑAVERAL","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260002804",""],
+["2026-12-17 14:07:05","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260004474",""],
+["2026-12-17 13:59:37","JARDIN PLAZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260004671",""],
 ["2026-12-17 13:49:17","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Monica Rodriguez","pagado","Primera cuota de siempre","20260004473",""],
 ["2026-12-17 13:48:32","CIUDADELA","Bono de espacio","ACCESS DAY",0,"Gratis","DANICA ANDREA GARCIA MONTERO","pagado","","20260003802",""],
 ["2026-12-17 13:46:24","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Julian Diaz","pagado","Primera cuota de siempre","20260004472",""],
