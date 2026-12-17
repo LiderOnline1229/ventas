@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-17 16:56:41","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Oscar Moreno","pagado","Primera cuota de siempre","20260004486",""],
+SABANA_MES['2026-12'] = [["2026-12-17 17:20:10","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260006604",""],
+["2026-12-17 17:18:38","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005493",""],
+["2026-12-17 17:08:56","SAN PIO","Cuota","RECURRENCIA PLAN FLEXIBLE PRO",297000,"Transferencia","ANGIE BERNAL","pagado","Cuota cambiada","20260005380",""],
+["2026-12-17 17:06:05","CIUDADELA","Bono de espacio","Tiquetera 1 Dia",40000,"Transferencia","Elkin Daniel Gil Castañeda","pagado","","20260003803",""],
+["2026-12-17 17:05:38","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Oscar Gomez","pagado","Primera cuota de siempre","20260004487",""],
+["2026-12-17 16:56:41","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Oscar Moreno","pagado","Primera cuota de siempre","20260004486",""],
 ["2026-12-17 16:52:28","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005263",""],
 ["2026-12-17 16:45:02","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004672",""],
 ["2026-12-17 16:40:49","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260006603",""],
