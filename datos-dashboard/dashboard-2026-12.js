@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-17 12:40:15","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005256",""],
+SABANA_MES['2026-12'] = [["2026-12-17 13:16:49","CAÑAVERAL","Cuota","PLAN COMFENALCO CATEGORIA A",63400,"Tarjeta","Nelly Tatiana Cuadros","pagado","Primera cuota de siempre","20260002803",""],
+["2026-12-17 13:06:55","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","NATALIA ANDREA RANGEL TORRA","pagado","Cuota cambiada","20260004467",""],
+["2026-12-17 13:05:09","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260004466",""],
+["2026-12-17 13:00:51","PARQUE CENTRAL","Bono de espacio","CORTESIA 1 SEMANA",0,"Gratis","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","","20260002711",""],
+["2026-12-17 12:40:15","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005256",""],
 ["2026-12-17 12:38:21","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",0,"Otro","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005255",""],
 ["2026-12-17 12:25:23","BOULEVARD","Cuota","Plan mes corporativo - 70",70000,"Transferencia","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005254",""],
 ["2026-12-17 12:19:50","SAN PIO","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005377",""],
