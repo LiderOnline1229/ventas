@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-17 10:30:12","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260005486",""],
+SABANA_MES['2026-12'] = [["2026-12-17 10:56:54","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","LILIBETH URIBE","pagado","Cuota cambiada","20260005489",""],
+["2026-12-17 10:56:36","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Primera cuota de siempre","20260005488",""],
+["2026-12-17 10:47:34","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","LILIBETH URIBE","pagado","Cuota cambiada","20260005487",""],
+["2026-12-17 10:41:12","PARQUE CENTRAL","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260002710",""],
+["2026-12-17 10:30:12","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260005486",""],
 ["2026-12-17 10:27:05","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","Abel Felipe Villarreal Hernández","pagado","Cuota renovada","20260005485",""],
 ["2026-12-17 10:15:05","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260005484",""],
 ["2026-12-17 10:02:11","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260006592",""],
