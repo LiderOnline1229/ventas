@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-18 14:57:33","SAN PIO","Bono servicio profesional","Bimestre Personalizado 12 Sesiones",931000,"Transferencia","Gerson Andres Triana Romero","pagado","","20260005393",""],
+SABANA_MES['2026-12'] = [["2026-12-18 15:28:27","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","Cuota cambiada","20260005292",""],
+["2026-12-18 15:23:14","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","YIBETH DAYANA RODRIGUEZ MONTOYA","pagado","Cuota renovada","20260005291",""],
+["2026-12-18 15:01:55","CIUDADELA","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260003815",""],
+["2026-12-18 14:57:33","SAN PIO","Bono servicio profesional","Bimestre Personalizado 12 Sesiones",931000,"Transferencia","Gerson Andres Triana Romero","pagado","","20260005393",""],
 ["2026-12-18 14:48:15","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260005290",""],
 ["2026-12-18 14:44:38","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JOAN STIVEN FLOREZ SARMIENTO","pagado","Cuota renovada","20260005289",""],
 ["2026-12-18 14:40:55","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Cuota renovada","20260004691",""],
