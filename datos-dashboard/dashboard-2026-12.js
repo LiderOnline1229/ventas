@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-18 16:43:49","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260002732",""],
+SABANA_MES['2026-12'] = [["2026-12-18 16:51:00","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004514",""],
+["2026-12-18 16:49:14","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","JUAN ESTEBAN ALARCON CASTRO","pagado","Primera cuota de siempre","20260004513",""],
+["2026-12-18 16:48:34","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","JUAN ESTEBAN ALARCON CASTRO","pagado","Primera cuota de siempre","20260004512",""],
+["2026-12-18 16:45:04","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260005295",""],
+["2026-12-18 16:43:49","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260002732",""],
 ["2026-12-18 16:42:56","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIBETH URIBE","pagado","","20260005510",""],
 ["2026-12-18 16:32:30","JARDIN PLAZA","Bono de espacio","Tiquetera 1 Dia",40000,"Datáfono","DANIMAR  MONCADA","pagado","","20260004695",""],
 ["2026-12-18 16:32:16","BOULEVARD","Bono servicio profesional","RETIRO DEBITO",190000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","","20260005294",""],
