@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-18 13:00:05","CIUDADELA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260003813",""],
+SABANA_MES['2026-12'] = [["2026-12-18 13:27:39","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260004687",""],
+["2026-12-18 13:19:53","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Cuota cambiada","20260006623",""],
+["2026-12-18 13:00:05","CIUDADELA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260003813",""],
 ["2026-12-18 12:45:07","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Carolina Lopez","pagado","Primera cuota de siempre","20260004510",""],
 ["2026-12-18 12:19:50","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","ANDREA GOMEZ URIBE","pagado","Primera cuota de siempre","20260002731",""],
 ["2026-12-18 12:16:30","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002730",""],
