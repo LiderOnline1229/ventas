@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-18 17:41:39","CEIBA 2","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006627",""],
+SABANA_MES['2026-12'] = [["2026-12-18 18:06:14","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004520",""],
+["2026-12-18 18:04:45","CEIBA 2","Cuota","PLAN MENSUAL",165000,"Efectivo","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Cuota renovada","20260006630",""],
+["2026-12-18 18:01:58","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006629",""],
+["2026-12-18 17:54:03","DE LA CUESTA","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIBETH URIBE","pagado","","20260005512",""],
+["2026-12-18 17:50:57","CEIBA 2","Bono servicio profesional","Valoracion Deportologo",149000,"Transferencia","KARINA CORONEL RUEDAS","pagado","","20260006628",""],
+["2026-12-18 17:41:39","CEIBA 2","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006627",""],
 ["2026-12-18 17:39:00","CEIBA 2","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260006626",""],
 ["2026-12-18 17:31:21","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260004697",""],
 ["2026-12-18 17:15:18","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","KAREN DANIELA CASTILLO SUAREZ","pagado","","20260004519",""],
