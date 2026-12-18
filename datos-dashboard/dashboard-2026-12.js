@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-18 10:59:53","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Otro","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005388",""],
+SABANA_MES['2026-12'] = [["2026-12-18 11:12:54","PRADO","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260004505",""],
+["2026-12-18 11:05:31","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006620",""],
+["2026-12-18 11:05:04","PROVENZA","Bono de espacio","ACCESS DAY",0,"Gratis","KAREN DANIELA CASTILLO SUAREZ","pagado","","20260003325",""],
+["2026-12-18 10:59:53","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Otro","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005388",""],
 ["2026-12-18 10:41:13","DE LA CUESTA","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","OSCAR M ALBARRACIN","pagado","Primera cuota de siempre","20260005500",""],
 ["2026-12-18 10:24:37","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Marlon Stiven Gelves Carrillo","pagado","","20260004504",""],
 ["2026-12-18 10:23:48","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Marlon Stiven Gelves Carrillo","pagado","","20260004503",""],
