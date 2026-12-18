@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-18 15:28:27","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","Cuota cambiada","20260005292",""],
+SABANA_MES['2026-12'] = [["2026-12-18 16:09:11","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002808",""],
+["2026-12-18 16:03:21","PROVENZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003330",""],
+["2026-12-18 15:47:32","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","ANDREA GOMEZ URIBE","pagado","Primera cuota de siempre","20260005505",""],
+["2026-12-18 15:45:43","DE LA CUESTA","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260005504",""],
+["2026-12-18 15:45:16","CIUDADELA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260003816",""],
+["2026-12-18 15:36:49","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","DANIMAR  MONCADA","pagado","Primera cuota de siempre","20260004692",""],
+["2026-12-18 15:33:51","PROVENZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","GABRIELA BALLESTEROS SANTOS","pagado","Cuota cambiada","20260003329",""],
+["2026-12-18 15:28:27","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","Cuota cambiada","20260005292",""],
 ["2026-12-18 15:23:14","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","YIBETH DAYANA RODRIGUEZ MONTOYA","pagado","Cuota renovada","20260005291",""],
 ["2026-12-18 15:01:55","CIUDADELA","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260003815",""],
 ["2026-12-18 14:57:33","SAN PIO","Bono servicio profesional","Bimestre Personalizado 12 Sesiones",931000,"Transferencia","Gerson Andres Triana Romero","pagado","","20260005393",""],
