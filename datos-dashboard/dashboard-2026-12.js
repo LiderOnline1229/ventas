@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-19 08:45:52","JARDIN PLAZA","Bono de espacio","ACCESS DAY",0,"Gratis","Diego Alexandry Rincon Sanchez","pagado","","20260004700",""],
+SABANA_MES['2026-12'] = [["2026-12-19 09:18:09","JARDIN PLAZA","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260004702",""],
+["2026-12-19 09:06:33","JARDIN PLAZA","Cuota","PLAN MENSUAL",165000,"Transferencia","Diego Alexandry Rincon Sanchez","pagado","Primera cuota de siempre","20260004701",""],
+["2026-12-19 08:45:52","JARDIN PLAZA","Bono de espacio","ACCESS DAY",0,"Gratis","Diego Alexandry Rincon Sanchez","pagado","","20260004700",""],
 ["2026-12-19 08:44:58","SAN PIO","Cuota","Plan mes corporativo - 90 ABIERTO y CERRADO",90000,"Datáfono","Marlon Stiven Gelves Carrillo","pagado","Cuota renovada","20260005401",""],
 ["2026-12-19 08:33:42","SAN PIO","Cuota","PLAN MENSUAL",165000,"Datáfono","JUAN ESTEBAN ALARCON CASTRO","pagado","Primera cuota de siempre","20260005400",""],
 ["2026-12-19 08:04:37","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","ANDREA GOMEZ URIBE","pagado","Primera cuota de siempre","20260002739",""],
