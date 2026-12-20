@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-19 17:18:10","CAÑAVERAL","Bono servicio profesional","RETIRO DEBITO",190000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260002814",""],
+SABANA_MES['2026-12'] = [["2026-12-19 19:09:31","SAN PIO","Cuota","PLAN COMFENALCO CATEGORIA A",63400,"Tarjeta","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260005410",""],
+["2026-12-19 18:47:16","CEIBA 2","Cuota","Plan mes corporativo - 99 ABIERTO",99000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Cuota renovada","20260006649",""],
+["2026-12-19 18:35:37","BOULEVARD","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7MESES GRATIS",690000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005315",""],
+["2026-12-19 18:12:35","CEIBA 2","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Otro","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Cuota cambiada","20260006648",""],
+["2026-12-19 17:45:42","JARDIN PLAZA","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Tarjeta","Lily Marcela Tapia Villadiego","pagado","Primera cuota de siempre","20260004707",""],
+["2026-12-19 17:18:10","CAÑAVERAL","Bono servicio profesional","RETIRO DEBITO",190000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260002814",""],
 ["2026-12-19 17:08:13","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260003826",""],
 ["2026-12-19 16:54:21","CEIBA 2","Cuota","Plan Bimestre 2026",180000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006647",""],
 ["2026-12-19 16:41:32","PROVENZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","LITZY SOFIA GALVIS CARDENAS","pagado","Cuota renovada","20260003342",""],
