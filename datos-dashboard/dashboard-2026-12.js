@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-20 12:52:36","SAN PIO","Bono de espacio","ACCESS 3 DAY CORPORATIVO",0,"Gratis","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260005417",""],
+SABANA_MES['2026-12'] = [["2026-12-20 14:17:05","DE LA CUESTA","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260005539",""],
+["2026-12-20 13:50:06","JARDIN PLAZA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","Primera cuota de siempre","20260004708",""],
+["2026-12-20 13:34:29","CEIBA 2","Bono de espacio","Tiquetera 8",84000,"Datáfono","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006655",""],
+["2026-12-20 13:27:06","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","Gerson Andres Triana Romero","pagado","Primera cuota de siempre","20260005418",""],
+["2026-12-20 13:24:45","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Cuota cambiada","20260005538",""],
+["2026-12-20 12:52:36","SAN PIO","Bono de espacio","ACCESS 3 DAY CORPORATIVO",0,"Gratis","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260005417",""],
 ["2026-12-20 12:50:41","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005416",""],
 ["2026-12-20 12:41:52","CEIBA 2","Bono de espacio","Tiquetera 8",84000,"Datáfono","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006654",""],
 ["2026-12-20 12:30:07","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","LILIBETH URIBE","pagado","Cuota cambiada","20260005537",""],
