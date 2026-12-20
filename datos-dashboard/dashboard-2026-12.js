@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-20 10:48:42","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006653",""],
+SABANA_MES['2026-12'] = [["2026-12-20 11:25:24","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003831",""],
+["2026-12-20 11:23:43","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003830",""],
+["2026-12-20 10:48:42","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006653",""],
 ["2026-12-20 10:32:26","SAN PIO","Bono de espacio","Tiquetera 8",84000,"Transferencia","Gerson Andres Triana Romero","pagado","","20260005413",""],
 ["2026-12-20 10:08:01","PARQUE CENTRAL","Cuota","PLAN 9 MESES OBSEQUIO 3 MESES (Boulevard, Parque Central, Cañaveral)",645000,"Efectivo","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002744",""],
 ["2026-12-20 09:51:34","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006652",""],
