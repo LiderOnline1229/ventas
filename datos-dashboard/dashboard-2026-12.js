@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-21 11:00:06","CEIBA 2","Cuota","Plan Easy Web $89000 (No vender)",89000,"Tarjeta","","pagado","Primera cuota de siempre","20260006670",""],
+SABANA_MES['2026-12'] = [["2026-12-21 11:04:38","CAÑAVERAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002823",""],
+["2026-12-21 11:01:43","CAÑAVERAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002822",""],
+["2026-12-21 11:00:06","CEIBA 2","Cuota","Plan Easy Web $89000 (No vender)",89000,"Tarjeta","","pagado","Cuota renovada","20260006670",""],
 ["2026-12-21 10:58:53","CEIBA 2","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260006669",""],
 ["2026-12-21 10:56:29","PROVENZA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",-650000,"Datáfono","GABRIELA BALLESTEROS SANTOS","devolución","Cuota renovada","20260003355","20260003336 - 18/12/2026"],
 ["2026-12-21 10:54:48","PROVENZA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",-650000,"Datáfono","GABRIELA BALLESTEROS SANTOS","devolución","Cuota renovada","20260003354","20260003335 - 18/12/2026"],
