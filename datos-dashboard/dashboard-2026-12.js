@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-21 08:57:06","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002749",""],
+SABANA_MES['2026-12'] = [["2026-12-21 09:10:34","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005425",""],
+["2026-12-21 09:04:28","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","Manuel Galán","pagado","Cuota cambiada","20260005424",""],
+["2026-12-21 09:03:20","CIUDADELA","Cuota","PLAN BASICO MENSUAL CAMBIO TARJETA",79600,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota cambiada","20260003841",""],
+["2026-12-21 09:00:10","PRADO","Cuota","PLAN BASICO MENSUAL CAMBIO TARJETA",79600,"Tarjeta","","pagado","Cuota renovada","20260004542",""],
+["2026-12-21 08:57:06","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002749",""],
 ["2026-12-21 08:55:35","PROVENZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","GABRIELA BALLESTEROS SANTOS","pagado","Primera cuota de siempre","20260003348",""],
 ["2026-12-21 08:50:57","CIUDADELA","Cuota","PLAN MES",165000,"Efectivo","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260003840",""],
 ["2026-12-21 08:45:16","PROVENZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260003347",""],
