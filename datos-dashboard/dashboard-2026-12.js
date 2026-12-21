@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-21 13:34:22","PRADO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JOHAN EDUARDO VASQUEZ PRADO","pagado","Cuota renovada","20260004552",""],
+SABANA_MES['2026-12'] = [["2026-12-21 13:57:50","PROVENZA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260003369",""],
+["2026-12-21 13:49:03","CEIBA 2","Cuota","PLAN MENSUAL",165000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006675",""],
+["2026-12-21 13:40:36","SAN PIO","Cuota","Plan Bimestre 2026",180000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005438",""],
+["2026-12-21 13:36:52","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUAN ESTEBAN ALARCON CASTRO","pagado","Primera cuota de siempre","20260005437",""],
+["2026-12-21 13:34:22","PRADO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JOHAN EDUARDO VASQUEZ PRADO","pagado","Cuota renovada","20260004552",""],
 ["2026-12-21 13:28:35","PROVENZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260003368",""],
 ["2026-12-21 13:27:55","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIANA SUAREZ","pagado","","20260004551",""],
 ["2026-12-21 13:22:27","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIANA SUAREZ","pagado","","20260004550",""],
