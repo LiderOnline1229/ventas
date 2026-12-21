@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-21 14:45:39","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","LILIANA SUAREZ","pagado","","20260005337",""],
+SABANA_MES['2026-12'] = [["2026-12-21 14:59:44","CEIBA 2","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260006677",""],
+["2026-12-21 14:58:59","PRADO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004559",""],
+["2026-12-21 14:55:18","PRADO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","Cuota cambiada","20260004558",""],
+["2026-12-21 14:45:39","BOULEVARD","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","LILIANA SUAREZ","pagado","","20260005337",""],
 ["2026-12-21 14:45:26","CAÑAVERAL","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260002827",""],
 ["2026-12-21 14:39:57","SAN PIO","Cuota","Plan Bimestre 2026",180000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005440",""],
 ["2026-12-21 14:39:28","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Catalina Gutierrez","pagado","Primera cuota de siempre","20260004557",""],
