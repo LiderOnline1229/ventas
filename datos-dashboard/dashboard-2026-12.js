@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-21 08:38:06","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005423",""],
+SABANA_MES['2026-12'] = [["2026-12-21 08:57:06","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002749",""],
+["2026-12-21 08:55:35","PROVENZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","GABRIELA BALLESTEROS SANTOS","pagado","Primera cuota de siempre","20260003348",""],
+["2026-12-21 08:50:57","CIUDADELA","Cuota","PLAN MES",165000,"Efectivo","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260003840",""],
+["2026-12-21 08:45:16","PROVENZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260003347",""],
+["2026-12-21 08:38:06","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005423",""],
 ["2026-12-21 08:32:26","CEIBA 2","Bono servicio profesional","Entrenamiento personalizado 12 sesiones",490000,"Transferencia","Yender Edgardo Ropero León","pagado","","20260006666",""],
 ["2026-12-21 08:31:13","CEIBA 2","Bono servicio profesional","Valoracion Deportologo",149000,"Transferencia","Yender Edgardo Ropero León","pagado","","20260006665",""],
 ["2026-12-21 08:29:46","CEIBA 2","Cuota","Plan Bimestre 2026",180000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260006664",""],
