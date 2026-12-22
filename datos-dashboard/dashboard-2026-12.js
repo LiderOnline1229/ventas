@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-22 07:43:30","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Marlon Stiven Gelves Carrillo","pagado","","20260004577",""],
+SABANA_MES['2026-12'] = [["2026-12-22 08:59:21","CAÑAVERAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","JHON ALEXANDER GUARIN CORREDOR","pagado","Cuota cambiada","20260002836",""],
+["2026-12-22 08:50:40","PROVENZA","Cuota","Plan Bimestre 2026",180000,"Transferencia","GABRIELA BALLESTEROS SANTOS","pagado","Primera cuota de siempre","20260003382",""],
+["2026-12-22 08:48:42","PROVENZA","Cuota","Plan Bimestre 2026",180000,"Transferencia","GABRIELA BALLESTEROS SANTOS","pagado","Cuota cambiada","20260003381",""],
+["2026-12-22 08:44:33","CAÑAVERAL","Cuota","EXCLUSIVO BOT PLAN 3 MESES + 3 MESES GRATIS",380000,"Tarjeta","Juan Arciniegas","pagado","Primera cuota de siempre","20260002835",""],
+["2026-12-22 08:29:23","PARQUE CENTRAL","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","","20260002765",""],
+["2026-12-22 08:24:49","SAN PIO","Cuota","LUCY - BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Transferencia","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260005458",""],
+["2026-12-22 07:43:30","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Marlon Stiven Gelves Carrillo","pagado","","20260004577",""],
 ["2026-12-22 07:21:48","SAN PIO","Cuota","LUCY - BLACKFRIDAY 2026 10 MESES Y 2 DE OBSEQUIO",650000,"Efectivo","NATHALY REYES ORTIZ","pagado","Cuota cambiada","20260005457",""],
 ["2026-12-22 06:58:50","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","VANESSA MARIA DEL PILAR LATORRE RIVERA","pagado","","20260004722",""],
 ["2026-12-22 06:28:00","DE LA CUESTA","Bono de espacio","ACCESS DAY 3 CORPORATIVO",0,"Gratis","OSCAR M ALBARRACIN","pagado","","20260005569",""],
