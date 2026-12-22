@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-22 17:20:27","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","JUAN ESTEBAN ALARCON CASTRO","pagado","Primera cuota de siempre","20260005474",""],
+SABANA_MES['2026-12'] = [["2026-12-22 17:32:57","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002841",""],
+["2026-12-22 17:27:15","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260004591",""],
+["2026-12-22 17:24:31","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260004590",""],
+["2026-12-22 17:20:27","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","JUAN ESTEBAN ALARCON CASTRO","pagado","Primera cuota de siempre","20260005474",""],
 ["2026-12-22 17:19:45","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","JUAN ESTEBAN ALARCON CASTRO","pagado","Primera cuota de siempre","20260005473",""],
 ["2026-12-22 17:18:41","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",590000,"Transferencia","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005358",""],
 ["2026-12-22 17:15:55","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005472",""],
