@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-22 13:47:44","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","NATHALY REYES ORTIZ","pagado","Cuota cambiada","20260005469",""],
+SABANA_MES['2026-12'] = [["2026-12-22 14:54:11","PROVENZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","JORGE  IVAN VALDE","pagado","","20260003391",""],
+["2026-12-22 14:44:36","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005583",""],
+["2026-12-22 14:40:22","CIUDADELA","Bono de espacio","ACCESS DAY",0,"Otro","JUNIOR SANTIAGO RANGEL DUARTE","pagado","","20260003857",""],
+["2026-12-22 14:40:09","BOULEVARD","Cuota","Plan corporativo cerrado MEDPLUS",60000,"Transferencia","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005353",""],
+["2026-12-22 14:36:24","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","YORLINO HERNANDEZ","pagado","Cuota renovada","20260004725",""],
+["2026-12-22 13:55:54","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","DANICA ANDREA GARCIA MONTERO","pagado","","20260005470",""],
+["2026-12-22 13:47:44","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","NATHALY REYES ORTIZ","pagado","Cuota cambiada","20260005469",""],
 ["2026-12-22 13:43:58","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Efectivo","NATHALY REYES ORTIZ","pagado","Cuota cambiada","20260005468",""],
 ["2026-12-22 13:41:40","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006709",""],
 ["2026-12-22 13:41:30","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006708",""],
