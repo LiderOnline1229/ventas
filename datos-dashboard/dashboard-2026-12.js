@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-22 12:05:20","BOULEVARD","Cuota","Plan mes corporativo - 70",70000,"Transferencia","LILIANA SUAREZ","pagado","Cuota renovada","20260005352",""],
+SABANA_MES['2026-12'] = [["2026-12-22 12:36:55","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005581",""],
+["2026-12-22 12:16:53","PROVENZA","Cuota","Plan Vuelve a Entrenar $49900 (No vender)",99900,"Tarjeta","","pagado","Cuota renovada","20260003387",""],
+["2026-12-22 12:14:11","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006707",""],
+["2026-12-22 12:12:13","PRADO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260004582",""],
+["2026-12-22 12:05:20","BOULEVARD","Cuota","Plan mes corporativo - 70",70000,"Transferencia","LILIANA SUAREZ","pagado","Cuota renovada","20260005352",""],
 ["2026-12-22 12:01:36","DE LA CUESTA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005580",""],
 ["2026-12-22 12:01:28","DE LA CUESTA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Cuota cambiada","20260005579",""],
 ["2026-12-22 12:00:05","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260006706",""],
