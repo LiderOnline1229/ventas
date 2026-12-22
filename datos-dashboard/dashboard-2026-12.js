@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-22 12:36:55","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005581",""],
+SABANA_MES['2026-12'] = [["2026-12-22 12:57:20","PROVENZA","Cuota","PLAN MENSUAL",165000,"Transferencia","JOHAN ANDRE SERNA VELASCO","pagado","Primera cuota de siempre","20260003388",""],
+["2026-12-22 12:45:13","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",99000,"Tarjeta","","pagado","Cuota renovada","20260005582",""],
+["2026-12-22 12:36:55","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005581",""],
 ["2026-12-22 12:16:53","PROVENZA","Cuota","Plan Vuelve a Entrenar $49900 (No vender)",99900,"Tarjeta","","pagado","Cuota renovada","20260003387",""],
 ["2026-12-22 12:14:11","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006707",""],
 ["2026-12-22 12:12:13","PRADO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260004582",""],
