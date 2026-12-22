@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-22 16:59:09","DE LA CUESTA","Bono de espacio","Tiquetera 1 Dia",40000,"Datáfono","LILIBETH URIBE","pagado","","20260005586",""],
+SABANA_MES['2026-12'] = [["2026-12-22 17:20:27","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","JUAN ESTEBAN ALARCON CASTRO","pagado","Primera cuota de siempre","20260005474",""],
+["2026-12-22 17:19:45","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","JUAN ESTEBAN ALARCON CASTRO","pagado","Primera cuota de siempre","20260005473",""],
+["2026-12-22 17:18:41","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",590000,"Transferencia","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005358",""],
+["2026-12-22 17:15:55","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005472",""],
+["2026-12-22 17:09:48","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","Diego Alexandry Rincon Sanchez","pagado","Primera cuota de siempre","20260004727",""],
+["2026-12-22 17:05:31","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Datáfono","Diego Alexandry Rincon Sanchez","pagado","Primera cuota de siempre","20260004726",""],
+["2026-12-22 16:59:09","DE LA CUESTA","Bono de espacio","Tiquetera 1 Dia",40000,"Datáfono","LILIBETH URIBE","pagado","","20260005586",""],
 ["2026-12-22 16:56:52","BOULEVARD","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","Primera cuota de siempre","20260005357",""],
 ["2026-12-22 16:53:49","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260004589",""],
 ["2026-12-22 16:52:49","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260004588",""],
