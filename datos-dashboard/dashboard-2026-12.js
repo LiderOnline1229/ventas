@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-23 13:17:55","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Carolina Lopez","pagado","Primera cuota de siempre","20260004604",""],
+SABANA_MES['2026-12'] = [["2026-12-23 13:29:45","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Angela Perez","pagado","Primera cuota de siempre","20260004606",""],
+["2026-12-23 13:28:47","BOULEVARD","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005373",""],
+["2026-12-23 13:26:04","BOULEVARD","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Otro","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005372",""],
+["2026-12-23 13:24:46","PROVENZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","JORGE  IVAN VALDE","pagado","","20260003400",""],
+["2026-12-23 13:21:57","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Cuota cambiada","20260002853",""],
+["2026-12-23 13:20:11","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Diana Ruiz","pagado","Primera cuota de siempre","20260004605",""],
+["2026-12-23 13:17:55","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Carolina Lopez","pagado","Primera cuota de siempre","20260004604",""],
 ["2026-12-23 13:15:03","CIUDADELA","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","JOHAN ANDRE SERNA VELASCO","pagado","Cuota cambiada","20260003868",""],
 ["2026-12-23 13:06:52","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","DUMAR DAVID DELGADO TORRES","pagado","Primera cuota de siempre","20260005604",""],
 ["2026-12-23 13:00:09","SAN PIO","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260005491",""],
