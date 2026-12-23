@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-23 10:23:01","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005368",""],
+SABANA_MES['2026-12'] = [["2026-12-23 10:34:02","SAN PIO","Bono de espacio","Tiquetera 1 Dia",40000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","","20260005487",""],
+["2026-12-23 10:31:58","BOULEVARD","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005369",""],
+["2026-12-23 10:28:53","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","","20260006724",""],
+["2026-12-23 10:23:01","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005368",""],
 ["2026-12-23 10:18:02","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260004739",""],
 ["2026-12-23 10:17:20","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","Maria Yaritza Cáceres Suárez","pagado","","20260004738",""],
 ["2026-12-23 10:16:31","CAÑAVERAL","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","JHON ALEXANDER GUARIN CORREDOR","pagado","Primera cuota de siempre","20260002847",""],
