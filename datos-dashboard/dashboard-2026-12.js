@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-23 14:50:11","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Monica suarez","pagado","Cuota cambiada","20260006732",""],
+SABANA_MES['2026-12'] = [["2026-12-23 15:26:43","CAÑAVERAL","Bono de espacio","MEMBRESIA 2026",190000,"Transferencia","Daniel Alexander Rangel Vera","pagado","","20260002855",""],
+["2026-12-23 15:18:54","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","LILIBETH URIBE","pagado","Cuota cambiada","20260005608",""],
+["2026-12-23 15:14:32","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260004743",""],
+["2026-12-23 15:11:50","PARQUE CENTRAL","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Cuota cambiada","20260002782",""],
+["2026-12-23 15:10:07","BOULEVARD","Bono servicio profesional","Trimestre Personalizado 12 Sesiones",1323000,"Transferencia","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","","20260005375",""],
+["2026-12-23 15:07:34","CIUDADELA","Bono de espacio","Tiquetera 8",84000,"Datáfono","ALIN JAMALITH TARAZONA CARVAJAL","pagado","","20260003871",""],
+["2026-12-23 15:05:30","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","DANIMAR  MONCADA","pagado","Primera cuota de siempre","20260004742",""],
+["2026-12-23 14:50:11","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Monica suarez","pagado","Cuota cambiada","20260006732",""],
 ["2026-12-23 14:49:22","PRADO","Cuota","Plan mes corporativo - 90 ABIERTO y CERRADO",90000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","Cuota renovada","20260004607",""],
 ["2026-12-23 14:30:32","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","JHON ALEXANDER GUARIN CORREDOR","pagado","Cuota cambiada","20260002854",""],
 ["2026-12-23 14:00:05","BOULEVARD","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",99000,"Tarjeta","","pagado","Cuota renovada","20260005374",""],
