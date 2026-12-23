@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-23 08:40:10","CEIBA 2","Bono de espacio","Tiquetera 8",84000,"Datáfono","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006722",""],
+SABANA_MES['2026-12'] = [["2026-12-23 09:00:09","CEIBA 2","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260006723",""],
+["2026-12-23 08:53:24","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",-380000,"Transferencia","JULIAN LEONARDO RUEDA LEON","devolución","Cuota renovada","20260005363","20260005170 - 14/12/2026"],
+["2026-12-23 08:52:17","CIUDADELA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260003865",""],
+["2026-12-23 08:40:10","CEIBA 2","Bono de espacio","Tiquetera 8",84000,"Datáfono","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006722",""],
 ["2026-12-23 08:35:33","PROVENZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","Yamile Andrea Méndez Cabrera","pagado","Cuota cambiada","20260003395",""],
 ["2026-12-23 07:39:20","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","JHON ALEXANDER GUARIN CORREDOR","pagado","Primera cuota de siempre","20260005484",""],
 ["2026-12-23 07:31:30","PARQUE CENTRAL","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Otro","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002775",""],
