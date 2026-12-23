@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-23 15:26:43","CAÑAVERAL","Bono de espacio","MEMBRESIA 2026",190000,"Transferencia","Daniel Alexander Rangel Vera","pagado","","20260002855",""],
+SABANA_MES['2026-12'] = [["2026-12-23 15:49:11","CIUDADELA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003872",""],
+["2026-12-23 15:37:02","JARDIN PLAZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260004745",""],
+["2026-12-23 15:33:20","JARDIN PLAZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260004744",""],
+["2026-12-23 15:26:43","CAÑAVERAL","Bono de espacio","MEMBRESIA 2026",190000,"Transferencia","Daniel Alexander Rangel Vera","pagado","","20260002855",""],
 ["2026-12-23 15:18:54","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","LILIBETH URIBE","pagado","Cuota cambiada","20260005608",""],
 ["2026-12-23 15:14:32","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260004743",""],
 ["2026-12-23 15:11:50","PARQUE CENTRAL","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Cuota cambiada","20260002782",""],
