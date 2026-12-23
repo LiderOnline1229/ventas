@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-23 17:30:09","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260004747",""],
+SABANA_MES['2026-12'] = [["2026-12-23 18:17:07","PRADO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260004609",""],
+["2026-12-23 18:11:46","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","Diego Alexandry Rincon Sanchez","pagado","Cuota cambiada","20260005378",""],
+["2026-12-23 18:11:03","BOULEVARD","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7MESES GRATIS",690000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005377",""],
+["2026-12-23 17:42:58","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006735",""],
+["2026-12-23 17:30:39","CEIBA 2","Cuota","PLAN MENSUAL",165000,"Transferencia","Diego Alexandry Rincon Sanchez","pagado","Primera cuota de siempre","20260006734",""],
+["2026-12-23 17:30:09","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260004747",""],
 ["2026-12-23 17:14:41","PRADO","Cuota","PLAN COMFENALCO CATEGORIA A",63400,"Tarjeta","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004608",""],
 ["2026-12-23 16:58:41","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Cuota cambiada","20260002784",""],
 ["2026-12-23 16:49:27","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Luz estela Anaya Díaz","pagado","Primera cuota de siempre","20260005609",""],
