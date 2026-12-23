@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-23 16:58:41","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Cuota cambiada","20260002784",""],
+SABANA_MES['2026-12'] = [["2026-12-23 17:30:09","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260004747",""],
+["2026-12-23 17:14:41","PRADO","Cuota","PLAN COMFENALCO CATEGORIA A",63400,"Tarjeta","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004608",""],
+["2026-12-23 16:58:41","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Cuota cambiada","20260002784",""],
 ["2026-12-23 16:49:27","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Luz estela Anaya Díaz","pagado","Primera cuota de siempre","20260005609",""],
 ["2026-12-23 16:36:14","JARDIN PLAZA","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260004746",""],
 ["2026-12-23 16:32:26","SAN PIO","Bono servicio profesional","Entrenamiento semi personalizado 8 sesiones",280000,"Transferencia","ANA MARIA FLOREZ","pagado","","20260005496",""],
