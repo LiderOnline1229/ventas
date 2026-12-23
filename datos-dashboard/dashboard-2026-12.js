@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-23 10:03:25","PRADO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260004603",""],
+SABANA_MES['2026-12'] = [["2026-12-23 10:23:01","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005368",""],
+["2026-12-23 10:18:02","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260004739",""],
+["2026-12-23 10:17:20","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","Maria Yaritza Cáceres Suárez","pagado","","20260004738",""],
+["2026-12-23 10:16:31","CAÑAVERAL","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","JHON ALEXANDER GUARIN CORREDOR","pagado","Primera cuota de siempre","20260002847",""],
+["2026-12-23 10:15:36","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260004737",""],
+["2026-12-23 10:14:53","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005486",""],
+["2026-12-23 10:14:31","CAÑAVERAL","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Efectivo","JHON ALEXANDER GUARIN CORREDOR","pagado","Primera cuota de siempre","20260002846",""],
+["2026-12-23 10:03:25","PRADO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260004603",""],
 ["2026-12-23 09:44:08","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Transferencia","Yender Edgardo Ropero León","pagado","","20260004736",""],
 ["2026-12-23 09:39:54","PRADO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","JURLEY PAOLA RIVEROS MEZA","pagado","Cuota renovada","20260004602",""],
 ["2026-12-23 09:37:46","SAN PIO","Bono de espacio","Tiquetera 8",84000,"Datáfono","NATHALY REYES ORTIZ","pagado","","20260005485",""],
