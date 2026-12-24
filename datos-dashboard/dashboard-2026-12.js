@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-24 12:41:43","PROVENZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","JORGE  IVAN VALDE","pagado","","20260003406",""],
+SABANA_MES['2026-12'] = [["2026-12-24 13:01:16","PROVENZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota cambiada","20260003407",""],
+["2026-12-24 13:00:30","DE LA CUESTA","Cuota","PLAN BASICO MENSUAL ESTUDIANTES",79600,"Tarjeta","","pagado","Cuota renovada","20260005620",""],
+["2026-12-24 12:41:43","PROVENZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","JORGE  IVAN VALDE","pagado","","20260003406",""],
 ["2026-12-24 12:35:59","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","Gerson Andres Triana Romero","pagado","Primera cuota de siempre","20260005510",""],
 ["2026-12-24 12:29:07","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","YURLEY KARINA FLOREZ BUITRAGO","pagado","Primera cuota de siempre","20260005619",""],
 ["2026-12-24 12:19:41","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002793",""],
