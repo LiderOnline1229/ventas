@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-24 10:44:28","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","DANICA ANDREA GARCIA MONTERO","pagado","","20260005504",""],
+SABANA_MES['2026-12'] = [["2026-12-24 10:49:07","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Kely xiomara pastran mora","pagado","Cuota cambiada","20260005386",""],
+["2026-12-24 10:46:40","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Otro","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002790",""],
+["2026-12-24 10:45:03","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260004748",""],
+["2026-12-24 10:44:28","SAN PIO","Bono de espacio","ACCESS DAY",0,"Gratis","DANICA ANDREA GARCIA MONTERO","pagado","","20260005504",""],
 ["2026-12-24 10:43:51","PARQUE CENTRAL","Bono de espacio","CORTESIA 1 SEMANA",0,"Gratis","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","","20260002789",""],
 ["2026-12-24 10:42:11","BOULEVARD","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7MESES GRATIS",690000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005385",""],
 ["2026-12-24 10:21:43","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota renovada","20260005384",""],
