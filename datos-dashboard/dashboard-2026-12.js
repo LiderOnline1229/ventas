@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-24 08:44:57","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006748",""],
+SABANA_MES['2026-12'] = [["2026-12-24 09:21:06","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Primera cuota de siempre","20260006749",""],
+["2026-12-24 09:06:55","SAN PIO","Bono servicio profesional","Entrenamiento personalizado 16 sesiones",600000,"Datáfono","Gerson Andres Triana Romero","pagado","","20260005503",""],
+["2026-12-24 09:06:45","PROVENZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260003404",""],
+["2026-12-24 09:06:35","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","Gerson Andres Triana Romero","pagado","Primera cuota de siempre","20260005502",""],
+["2026-12-24 08:44:57","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006748",""],
 ["2026-12-24 08:41:05","CEIBA 2","Bono de espacio","Tiquetera 8",84000,"Datáfono","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260006747",""],
 ["2026-12-24 08:13:33","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260006746",""],
 ["2026-12-24 08:08:05","PARQUE CENTRAL","Bono de espacio","ACCESS 1 DAY",0,"Gratis","LILIBETH URIBE","pagado","","20260002786",""],
