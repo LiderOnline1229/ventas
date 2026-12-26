@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-26 17:00:12","CEIBA 2","Cuota","PLAN MENSUAL",165000,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota renovada","20260006776",""],
+SABANA_MES['2026-12'] = [["2026-12-26 17:19:26","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003888",""],
+["2026-12-26 17:12:52","CEIBA 2","Bono de espacio","Tiquetera 8",84000,"Transferencia","Yender Edgardo Ropero León","pagado","","20260006779",""],
+["2026-12-26 17:12:42","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Datáfono","KARINA CORONEL RUEDAS","pagado","","20260006778",""],
+["2026-12-26 17:12:25","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Datáfono","KARINA CORONEL RUEDAS","pagado","","20260006777",""],
+["2026-12-26 17:09:08","JARDIN PLAZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260004764",""],
+["2026-12-26 17:08:54","JARDIN PLAZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260004763",""],
+["2026-12-26 17:00:12","CEIBA 2","Cuota","PLAN MENSUAL",165000,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota renovada","20260006776",""],
 ["2026-12-26 16:59:20","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005409",""],
 ["2026-12-26 16:51:59","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002811",""],
 ["2026-12-26 16:47:49","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002810",""],
