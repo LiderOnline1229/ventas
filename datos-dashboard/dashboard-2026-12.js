@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-26 16:59:20","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005409",""],
+SABANA_MES['2026-12'] = [["2026-12-26 17:00:12","CEIBA 2","Cuota","PLAN MENSUAL",165000,"Transferencia","Yender Edgardo Ropero León","pagado","Cuota renovada","20260006776",""],
+["2026-12-26 16:59:20","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005409",""],
 ["2026-12-26 16:51:59","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002811",""],
 ["2026-12-26 16:47:49","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002810",""],
 ["2026-12-26 16:47:31","DE LA CUESTA","Cuota","PLAN MENSUAL",165000,"Transferencia","LILIBETH URIBE","pagado","Cuota cambiada","20260005651",""],
