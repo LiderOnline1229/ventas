@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-26 17:19:26","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003888",""],
+SABANA_MES['2026-12'] = [["2026-12-26 18:21:05","JARDIN PLAZA","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Efectivo","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260004765",""],
+["2026-12-26 17:37:13","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006780",""],
+["2026-12-26 17:19:26","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003888",""],
 ["2026-12-26 17:12:52","CEIBA 2","Bono de espacio","Tiquetera 8",84000,"Transferencia","Yender Edgardo Ropero León","pagado","","20260006779",""],
 ["2026-12-26 17:12:42","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Datáfono","KARINA CORONEL RUEDAS","pagado","","20260006778",""],
 ["2026-12-26 17:12:25","CEIBA 2","Bono de espacio","Tiquetera 14",114000,"Datáfono","KARINA CORONEL RUEDAS","pagado","","20260006777",""],
