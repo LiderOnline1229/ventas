@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-27 10:02:46","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260004769",""],
+SABANA_MES['2026-12'] = [["2026-12-27 10:38:19","PARQUE CENTRAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Efectivo","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002813",""],
+["2026-12-27 10:37:18","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260004771",""],
+["2026-12-27 10:36:59","JARDIN PLAZA","Bono de espacio","ACCESS DAY",0,"Gratis","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260004770",""],
+["2026-12-27 10:36:12","DE LA CUESTA","Bono de espacio","Tiquetera 8",84000,"Transferencia","Jhonatan Andrés Garcés Arias","pagado","","20260005655",""],
+["2026-12-27 10:32:07","CAÑAVERAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","Daniel Alexander Rangel Vera","pagado","Primera cuota de siempre","20260002874",""],
+["2026-12-27 10:14:44","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Luz estela Anaya Díaz","pagado","Primera cuota de siempre","20260002812",""],
+["2026-12-27 10:02:46","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260004769",""],
 ["2026-12-27 10:02:23","BOULEVARD","Bono de espacio","Tiquetera 8",84000,"Datáfono","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","","20260005414",""],
 ["2026-12-27 10:02:22","CEIBA 2","Cuota","PLAN MENSUAL",165000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006786",""],
 ["2026-12-27 10:01:46","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260004768",""],
