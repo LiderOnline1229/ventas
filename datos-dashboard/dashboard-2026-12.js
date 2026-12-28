@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-28 13:01:12","PROVENZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003433",""],
+SABANA_MES['2026-12'] = [["2026-12-28 13:44:43","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","Yannit Villabona","pagado","Cuota renovada","20260004786",""],
+["2026-12-28 13:44:17","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005434",""],
+["2026-12-28 13:37:59","BOULEVARD","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Transferencia","ANA MARIA FLOREZ","pagado","Cuota cambiada","20260005433",""],
+["2026-12-28 13:33:00","CAÑAVERAL","Cuota","EXCLUSIVO BOT PLAN 3 MESES + 3 MESES GRATIS",380000,"Tarjeta","Diana Quintero","pagado","Primera cuota de siempre","20260002883",""],
+["2026-12-28 13:31:56","DE LA CUESTA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Jhonatan Andrés Garcés Arias","pagado","Cuota cambiada","20260005672",""],
+["2026-12-28 13:24:21","CEIBA 2","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260006807",""],
+["2026-12-28 13:15:39","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260005549",""],
+["2026-12-28 13:01:12","PROVENZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003433",""],
 ["2026-12-28 12:54:21","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260004785",""],
 ["2026-12-28 12:47:26","JARDIN PLAZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260004784",""],
 ["2026-12-28 12:43:58","CAÑAVERAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002882",""],
