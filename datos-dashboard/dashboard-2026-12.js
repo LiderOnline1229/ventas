@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-28 08:25:31","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260005419",""],
+SABANA_MES['2026-12'] = [["2026-12-28 08:59:07","PARQUE CENTRAL","Bono de espacio","ACCESS 1 DAY",0,"Gratis","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","","20260002814",""],
+["2026-12-28 08:58:54","PROVENZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","Yamile Andrea Méndez Cabrera","pagado","Primera cuota de siempre","20260003427",""],
+["2026-12-28 08:57:10","CAÑAVERAL","Cuota","EXCLUSIVO BOT PLAN 3 MESES + 3 MESES GRATIS",380000,"Tarjeta","Jack Alvarado","pagado","Primera cuota de siempre","20260002878",""],
+["2026-12-28 08:49:26","SAN PIO","Bono servicio profesional","Bimestre Semi Personalizado 8 sesiones",532000,"Efectivo","NATHALY REYES ORTIZ","pagado","","20260005538",""],
+["2026-12-28 08:44:07","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260003901",""],
+["2026-12-28 08:41:10","CAÑAVERAL","Bono de espacio","Tiquetera 8",84000,"Transferencia","JHON ALEXANDER GUARIN CORREDOR","pagado","","20260002877",""],
+["2026-12-28 08:38:11","CIUDADELA","Bono de espacio","Tiquetera 8",84000,"Transferencia","JOHAN ANDRE SERNA VELASCO","pagado","","20260003900",""],
+["2026-12-28 08:25:31","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260005419",""],
 ["2026-12-28 08:25:14","SAN PIO","Bono de espacio","Tiquetera 8",84000,"Datáfono","NATHALY REYES ORTIZ","pagado","","20260005537",""],
 ["2026-12-28 08:24:40","SAN PIO","Bono de espacio","Tiquetera 8",84000,"Datáfono","NATHALY REYES ORTIZ","pagado","","20260005536",""],
 ["2026-12-28 08:23:38","DE LA CUESTA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005660",""],
