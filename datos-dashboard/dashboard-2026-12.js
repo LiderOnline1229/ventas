@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-28 15:54:35","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Cuota renovada","20260004791",""],
+SABANA_MES['2026-12'] = [["2026-12-28 16:09:25","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260004678",""],
+["2026-12-28 16:09:01","CEIBA 2","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Datáfono","KARINA CORONEL RUEDAS","pagado","Primera cuota de siempre","20260006809",""],
+["2026-12-28 16:08:26","SAN PIO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005558",""],
+["2026-12-28 16:08:25","PARQUE CENTRAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002825",""],
+["2026-12-28 15:54:35","JARDIN PLAZA","Cuota","Plan mes corporativo - 70 - CERRADO",70000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Cuota renovada","20260004791",""],
 ["2026-12-28 15:52:31","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260004677",""],
 ["2026-12-28 15:52:31","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","DANIMAR  MONCADA","pagado","Primera cuota de siempre","20260004790",""],
 ["2026-12-28 15:50:56","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","ALEJANDRA CAÑA ARÉVALO","pagado","Cuota renovada","20260005440",""],
