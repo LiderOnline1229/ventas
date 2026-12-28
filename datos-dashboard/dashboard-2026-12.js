@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-28 12:25:09","BOULEVARD","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7MESES GRATIS",690000,"Efectivo","Kely xiomara pastran mora","pagado","Primera cuota de siempre","20260005431",""],
+SABANA_MES['2026-12'] = [["2026-12-28 12:54:21","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260004785",""],
+["2026-12-28 12:47:26","JARDIN PLAZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260004784",""],
+["2026-12-28 12:43:58","CAÑAVERAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002882",""],
+["2026-12-28 12:42:08","PROVENZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","Yamile Andrea Méndez Cabrera","pagado","Primera cuota de siempre","20260003432",""],
+["2026-12-28 12:30:04","CAÑAVERAL","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260002881",""],
+["2026-12-28 12:30:04","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260005432",""],
+["2026-12-28 12:30:04","CEIBA 2","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260006806",""],
+["2026-12-28 12:25:09","BOULEVARD","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7MESES GRATIS",690000,"Efectivo","Kely xiomara pastran mora","pagado","Primera cuota de siempre","20260005431",""],
 ["2026-12-28 12:23:30","PARQUE CENTRAL","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota cambiada","20260002821",""],
 ["2026-12-28 12:16:00","PARQUE CENTRAL","Cuota","Plan Easy Web $89000 (No vender)",89000,"Tarjeta","","pagado","Cuota renovada","20260002820",""],
 ["2026-12-28 12:15:49","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260005548",""],
