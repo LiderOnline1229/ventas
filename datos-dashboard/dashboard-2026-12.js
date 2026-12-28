@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-28 08:05:15","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005535",""],
+SABANA_MES['2026-12'] = [["2026-12-28 08:25:31","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260005419",""],
+["2026-12-28 08:25:14","SAN PIO","Bono de espacio","Tiquetera 8",84000,"Datáfono","NATHALY REYES ORTIZ","pagado","","20260005537",""],
+["2026-12-28 08:24:40","SAN PIO","Bono de espacio","Tiquetera 8",84000,"Datáfono","NATHALY REYES ORTIZ","pagado","","20260005536",""],
+["2026-12-28 08:23:38","DE LA CUESTA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005660",""],
+["2026-12-28 08:15:38","PRADO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","ALEJANDRA ALMEIDA ALMEIDA","pagado","Primera cuota de siempre","20260004660",""],
+["2026-12-28 08:08:53","CIUDADELA","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Datáfono","JOHAN ANDRE SERNA VELASCO","pagado","Cuota cambiada","20260003899",""],
+["2026-12-28 08:07:27","PRADO","Cuota","PLAN DUO 10 MESES Y 2 MESES DE OBSEQUIO",690000,"Efectivo","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260004659",""],
+["2026-12-28 08:05:15","SAN PIO","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260005535",""],
 ["2026-12-28 07:59:42","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260006797",""],
 ["2026-12-28 07:08:57","DE LA CUESTA","Cuota","PLAN MENSUAL",165000,"Transferencia","OSCAR M ALBARRACIN","pagado","Primera cuota de siempre","20260005659",""],
 ["2026-12-28 05:57:35","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004658",""],
