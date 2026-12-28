@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-28 12:16:00","PARQUE CENTRAL","Cuota","Plan Easy Web $89000 (No vender)",89000,"Tarjeta","","pagado","Cuota renovada","20260002820",""],
+SABANA_MES['2026-12'] = [["2026-12-28 12:25:09","BOULEVARD","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7MESES GRATIS",690000,"Efectivo","Kely xiomara pastran mora","pagado","Primera cuota de siempre","20260005431",""],
+["2026-12-28 12:23:30","PARQUE CENTRAL","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota cambiada","20260002821",""],
+["2026-12-28 12:16:00","PARQUE CENTRAL","Cuota","Plan Easy Web $89000 (No vender)",89000,"Tarjeta","","pagado","Cuota renovada","20260002820",""],
 ["2026-12-28 12:15:49","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260005548",""],
 ["2026-12-28 12:15:27","PROVENZA","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",79600,"Tarjeta","","pagado","Cuota renovada","20260003431",""],
 ["2026-12-28 12:15:21","PARQUE CENTRAL","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO WEB",99000,"Tarjeta","","pagado","Cuota renovada","20260002819",""],
