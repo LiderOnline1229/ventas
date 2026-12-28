@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-28 14:43:17","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Daniel Alexander Rangel Vera","pagado","Primera cuota de siempre","20260002884",""],
+SABANA_MES['2026-12'] = [["2026-12-28 15:00:09","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Monica suarez","pagado","Cuota renovada","20260005551",""],
+["2026-12-28 14:54:20","BOULEVARD","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7MESES GRATIS",690000,"Datáfono","ANGIE RUBIELA RAMIREZ ALMEIDA","pagado","Primera cuota de siempre","20260005436",""],
+["2026-12-28 14:53:51","SAN PIO","Cuota","Plan 2 Meses - Por tu Fidelidad Amor y Amistad COUNTER",-380000,"Efectivo","Gerson Andres Triana Romero","devolución","Cuota renovada","20260005550","20260003888 - 28/09/2026"],
+["2026-12-28 14:43:17","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Daniel Alexander Rangel Vera","pagado","Primera cuota de siempre","20260002884",""],
 ["2026-12-28 14:42:31","PARQUE CENTRAL","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260002824",""],
 ["2026-12-28 14:41:10","PARQUE CENTRAL","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","ALIN JAMALITH TARAZONA CARVAJAL","pagado","Cuota cambiada","20260002823",""],
 ["2026-12-28 14:39:02","PARQUE CENTRAL","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260002822",""],
