@@ -1,5 +1,6 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-28 12:54:21","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260004785",""],
+SABANA_MES['2026-12'] = [["2026-12-28 13:01:12","PROVENZA","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003433",""],
+["2026-12-28 12:54:21","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","","20260004785",""],
 ["2026-12-28 12:47:26","JARDIN PLAZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260004784",""],
 ["2026-12-28 12:43:58","CAÑAVERAL","Cuota","NAVIDAD 2026 9 MESES Y 3 MESES DE OBSEQUIO",650000,"Datáfono","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260002882",""],
 ["2026-12-28 12:42:08","PROVENZA","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Efectivo","Yamile Andrea Méndez Cabrera","pagado","Primera cuota de siempre","20260003432",""],
