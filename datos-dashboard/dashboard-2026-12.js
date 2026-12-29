@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-29 16:47:00","JARDIN PLAZA","Cuota","PLAN BASICO MENSUAL CAMBIO TARJETA",79600,"Tarjeta","","pagado","Cuota renovada","20260004813",""],
+SABANA_MES['2026-12'] = [["2026-12-29 16:59:56","PROVENZA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Móvil","MARIA VALENTINA AYALA CURUBO","pagado","Primera cuota de siempre","20260003455",""],
+["2026-12-29 16:54:04","JARDIN PLAZA","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260004814",""],
+["2026-12-29 16:53:31","PRADO","Cuota","PLAN BASICO MENSUAL ESTUDIANTES WEB",59700,"Tarjeta","Andres Gomez","pagado","Primera cuota de siempre","20260004710",""],
+["2026-12-29 16:52:25","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","LILIANA SUAREZ","pagado","Cuota cambiada","20260005477",""],
+["2026-12-29 16:47:00","JARDIN PLAZA","Cuota","PLAN BASICO MENSUAL CAMBIO TARJETA",79600,"Tarjeta","","pagado","Cuota renovada","20260004813",""],
 ["2026-12-29 16:45:45","JARDIN PLAZA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260004812",""],
 ["2026-12-29 16:44:36","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006851",""],
 ["2026-12-29 16:43:30","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260005711",""],
