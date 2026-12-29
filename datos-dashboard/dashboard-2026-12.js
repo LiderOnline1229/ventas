@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-29 08:12:08","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260004695",""],
+SABANA_MES['2026-12'] = [["2026-12-29 08:59:45","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004696",""],
+["2026-12-29 08:37:34","PARQUE CENTRAL","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260002858",""],
+["2026-12-29 08:34:28","PARQUE CENTRAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260002857",""],
+["2026-12-29 08:25:51","SAN PIO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Datáfono","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260005575",""],
+["2026-12-29 08:12:08","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260004695",""],
 ["2026-12-29 08:10:09","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260004694",""],
 ["2026-12-29 08:08:49","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Cuota cambiada","20260005696",""],
 ["2026-12-29 08:04:21","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Maria Alejandra Avila Espinosa","pagado","Primera cuota de siempre","20260005695",""],
