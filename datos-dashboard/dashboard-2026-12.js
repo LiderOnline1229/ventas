@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-29 14:15:04","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005585",""],
+SABANA_MES['2026-12'] = [["2026-12-29 14:28:45","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260005466",""],
+["2026-12-29 14:27:28","CAÑAVERAL","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002898",""],
+["2026-12-29 14:27:28","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260004808",""],
+["2026-12-29 14:15:04","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005585",""],
 ["2026-12-29 14:13:11","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005584",""],
 ["2026-12-29 14:06:23","CEIBA 2","Cuota","Plan Bimestre 2026",180000,"Datáfono","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006843",""],
 ["2026-12-29 13:53:33","CIUDADELA","Bono de espacio","ACCESS DAY",0,"Efectivo","NATALIA ANDREA RANGEL TORRA","pagado","","20260003922",""],
