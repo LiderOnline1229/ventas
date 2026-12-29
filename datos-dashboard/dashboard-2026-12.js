@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-29 14:28:45","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260005466",""],
+SABANA_MES['2026-12'] = [["2026-12-29 14:36:45","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260006845",""],
+["2026-12-29 14:35:34","CEIBA 2","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260006844",""],
+["2026-12-29 14:31:56","SAN PIO","Bono de espacio","Tiquetera 8",84000,"Datáfono","Gerson Andres Triana Romero","pagado","","20260005586",""],
+["2026-12-29 14:28:45","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Marlon Stiven Gelves Carrillo","pagado","Primera cuota de siempre","20260005466",""],
 ["2026-12-29 14:27:28","CAÑAVERAL","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002898",""],
 ["2026-12-29 14:27:28","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260004808",""],
 ["2026-12-29 14:15:04","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005585",""],
