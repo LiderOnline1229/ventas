@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 15:44:35","DE LA CUESTA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005732",""],
+SABANA_MES['2026-12'] = [["2026-12-30 16:06:30","JARDIN PLAZA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260004832",""],
+["2026-12-30 16:03:51","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","DANICA ANDREA GARCIA MONTERO","pagado","Cuota cambiada","20260003950",""],
+["2026-12-30 15:44:35","DE LA CUESTA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005732",""],
 ["2026-12-30 15:42:42","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004740",""],
 ["2026-12-30 15:37:47","CIUDADELA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Efectivo","ALIN JAMALITH TARAZONA CARVAJAL","pagado","Primera cuota de siempre","20260003949",""],
 ["2026-12-30 15:35:09","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Datáfono","Marlon Stiven Gelves Carrillo","pagado","Cuota cambiada","20260004739",""],
