@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 12:39:44","BOULEVARD","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","Kely xiomara pastran mora","pagado","Primera cuota de siempre","20260005505",""],
+SABANA_MES['2026-12'] = [["2026-12-30 12:58:19","CEIBA 2","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006886",""],
+["2026-12-30 12:55:17","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260004730",""],
+["2026-12-30 12:49:48","CIUDADELA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260003946",""],
+["2026-12-30 12:44:35","PROVENZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003470",""],
+["2026-12-30 12:44:08","PRADO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","DANIELA FLOREZ VARGAS","pagado","Cuota renovada","20260004729",""],
+["2026-12-30 12:43:40","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Yender Edgardo Ropero León","pagado","Primera cuota de siempre","20260004830",""],
+["2026-12-30 12:39:44","BOULEVARD","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","Kely xiomara pastran mora","pagado","Primera cuota de siempre","20260005505",""],
 ["2026-12-30 12:35:35","CAÑAVERAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JHON ALEXANDER GUARIN CORREDOR","pagado","Cuota cambiada","20260002906",""],
 ["2026-12-30 12:34:53","CAÑAVERAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Otro","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260002905",""],
 ["2026-12-30 12:33:21","PROVENZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","Yamile Andrea Méndez Cabrera","pagado","","20260003469",""],
