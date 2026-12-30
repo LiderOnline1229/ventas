@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 16:06:30","JARDIN PLAZA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260004832",""],
+SABANA_MES['2026-12'] = [["2026-12-30 16:13:32","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006891",""],
+["2026-12-30 16:11:53","DE LA CUESTA","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","MARIA JOSE SUAREZ TAMAYO","pagado","Primera cuota de siempre","20260005733",""],
+["2026-12-30 16:10:51","JARDIN PLAZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","KAREN DANIELA CASTILLO SUAREZ","pagado","Cuota cambiada","20260004833",""],
+["2026-12-30 16:09:51","CEIBA 2","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260006890",""],
+["2026-12-30 16:06:30","JARDIN PLAZA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260004832",""],
 ["2026-12-30 16:03:51","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","DANICA ANDREA GARCIA MONTERO","pagado","Cuota cambiada","20260003950",""],
 ["2026-12-30 15:44:35","DE LA CUESTA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","LILIBETH URIBE","pagado","Primera cuota de siempre","20260005732",""],
 ["2026-12-30 15:42:42","PRADO","Bono de espacio","ACCESS 1 DAY",0,"Gratis","ERIKA JULIANA BARAJAS SALGADO","pagado","","20260004740",""],
