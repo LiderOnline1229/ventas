@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 17:13:10","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Luz estela Anaya Díaz","pagado","Cuota cambiada","20260002898",""],
+SABANA_MES['2026-12'] = [["2026-12-30 17:25:08","PARQUE CENTRAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",-650000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","devolución","Cuota renovada","20260002899","20260002892 - 30/12/2026"],
+["2026-12-30 17:24:21","CIUDADELA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Otro","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260003953",""],
+["2026-12-30 17:21:48","CEIBA 2","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006893",""],
+["2026-12-30 17:17:49","PRADO","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260004744",""],
+["2026-12-30 17:15:05","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260005516",""],
+["2026-12-30 17:13:10","PARQUE CENTRAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","Luz estela Anaya Díaz","pagado","Cuota cambiada","20260002898",""],
 ["2026-12-30 17:08:54","CEIBA 2","Bono de espacio","ACCESS DAY",0,"Gratis","KARINA CORONEL RUEDAS","pagado","","20260006892",""],
 ["2026-12-30 17:02:59","CIUDADELA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Datáfono","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260003952",""],
 ["2026-12-30 17:00:31","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260005515",""],
