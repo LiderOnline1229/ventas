@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 14:41:38","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Daniel Alexander Rangel Vera","pagado","Primera cuota de siempre","20260002911",""],
+SABANA_MES['2026-12'] = [["2026-12-30 14:56:23","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005509",""],
+["2026-12-30 14:53:46","SAN PIO","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Cuota renovada","20260005623",""],
+["2026-12-30 14:52:44","SAN PIO","Cuota","PLAN 10 MESES SEPTIEMBRE 2026 + 2 MESES OBSEQUIO",0,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","devolución","Cuota renovada","20260005622","20260003931 - 29/09/2026"],
+["2026-12-30 14:51:37","PARQUE CENTRAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Otro","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Cuota cambiada","20260002893",""],
+["2026-12-30 14:47:16","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","Marlon Stiven Gelves Carrillo","pagado","Cuota cambiada","20260004736",""],
+["2026-12-30 14:43:55","JARDIN PLAZA","Cuota","PLAN MENSUAL",165000,"Transferencia","Maria Yaritza Cáceres Suárez","pagado","Primera cuota de siempre","20260004831",""],
+["2026-12-30 14:41:38","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Efectivo","Daniel Alexander Rangel Vera","pagado","Primera cuota de siempre","20260002911",""],
 ["2026-12-30 14:33:22","PARQUE CENTRAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260002892",""],
 ["2026-12-30 14:30:06","PRADO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260004735",""],
 ["2026-12-30 14:23:47","BOULEVARD","Cuota","Plan Anual exclusivo corporativo 590",590000,"Transferencia","LILIANA SUAREZ","pagado","Primera cuota de siempre","20260005508",""],
