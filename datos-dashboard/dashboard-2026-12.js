@@ -1,5 +1,10 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 08:20:06","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260005606",""],
+SABANA_MES['2026-12'] = [["2026-12-30 08:52:28","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Datáfono","ERIKA JULIANA BARAJAS SALGADO","pagado","Primera cuota de siempre","20260004724",""],
+["2026-12-30 08:33:17","CEIBA 2","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006878",""],
+["2026-12-30 08:28:08","JARDIN PLAZA","Bono de espacio","ACCESS DAY",0,"Gratis","Yender Edgardo Ropero León","pagado","","20260004824",""],
+["2026-12-30 08:26:55","CEIBA 2","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006877",""],
+["2026-12-30 08:23:28","DE LA CUESTA","Bono servicio profesional","Entrenamiento personalizado 20 sesiones",700000,"Transferencia","OSCAR M ALBARRACIN","pagado","","20260005720",""],
+["2026-12-30 08:20:06","SAN PIO","Cuota","MEGA PRIMA 2026 PLAN 6  MESES + 7 MESES GRATIS",690000,"Datáfono","NATHALY REYES ORTIZ","pagado","Primera cuota de siempre","20260005606",""],
 ["2026-12-30 08:17:13","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260005491",""],
 ["2026-12-30 08:16:49","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","TATIANA CAROLINA ORDUZ GOMEZ","pagado","","20260005490",""],
 ["2026-12-30 08:15:04","BOULEVARD","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Cuota cambiada","20260005489",""],
