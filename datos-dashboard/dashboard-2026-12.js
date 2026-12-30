@@ -1,5 +1,9 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 10:36:47","PROVENZA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Efectivo","GABRIELA BALLESTEROS SANTOS","pagado","Cuota cambiada","20260003465",""],
+SABANA_MES['2026-12'] = [["2026-12-30 10:44:54","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Kely xiomara pastran mora","pagado","","20260005498",""],
+["2026-12-30 10:43:05","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota cambiada","20260005611",""],
+["2026-12-30 10:42:08","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","ANA MARIA FLOREZ","pagado","Primera cuota de siempre","20260003939",""],
+["2026-12-30 10:40:44","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005497",""],
+["2026-12-30 10:36:47","PROVENZA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Efectivo","GABRIELA BALLESTEROS SANTOS","pagado","Cuota cambiada","20260003465",""],
 ["2026-12-30 10:27:31","DE LA CUESTA","Bono de espacio","Tiquetera 14",114000,"Transferencia","OSCAR M ALBARRACIN","pagado","","20260005723",""],
 ["2026-12-30 10:27:24","PROVENZA","Cuota","CONTROL INTERNO",0,"Otro","MARICELA VACA","pagado","Primera cuota de siempre","20260003464",""],
 ["2026-12-30 10:26:56","DE LA CUESTA","Bono de espacio","Tiquetera 14",114000,"Transferencia","OSCAR M ALBARRACIN","pagado","","20260005722",""],
