@@ -1,5 +1,11 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 17:25:08","PARQUE CENTRAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",-650000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","devolución","Cuota renovada","20260002899","20260002892 - 30/12/2026"],
+SABANA_MES['2026-12'] = [["2026-12-30 17:35:34","CAÑAVERAL","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Datáfono","Daniel Alexander Rangel Vera","pagado","Primera cuota de siempre","20260002913",""],
+["2026-12-30 17:35:30","SAN PIO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005626",""],
+["2026-12-30 17:35:27","JARDIN PLAZA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Datáfono","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","Primera cuota de siempre","20260004837",""],
+["2026-12-30 17:30:28","PARQUE CENTRAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Cuota renovada","20260002900",""],
+["2026-12-30 17:30:26","BOULEVARD","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","Luz estela Anaya Díaz","pagado","Primera cuota de siempre","20260005517",""],
+["2026-12-30 17:29:21","SAN PIO","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","sebastian gongora","pagado","Cuota cambiada","20260005625",""],
+["2026-12-30 17:25:08","PARQUE CENTRAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",-650000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","devolución","Cuota renovada","20260002899","20260002892 - 30/12/2026"],
 ["2026-12-30 17:24:21","CIUDADELA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Otro","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260003953",""],
 ["2026-12-30 17:21:48","CEIBA 2","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","KARINA CORONEL RUEDAS","pagado","Cuota cambiada","20260006893",""],
 ["2026-12-30 17:17:49","PRADO","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260004744",""],
