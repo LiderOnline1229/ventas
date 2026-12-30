@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 16:45:54","CIUDADELA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Datáfono","ALIN JAMALITH TARAZONA CARVAJAL","pagado","Primera cuota de siempre","20260003951",""],
+SABANA_MES['2026-12'] = [["2026-12-30 17:00:31","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Cuota renovada","20260005515",""],
+["2026-12-30 16:58:41","JARDIN PLAZA","Bono de espacio","Tiquetera 1 Dia",40000,"Datáfono","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260004836",""],
+["2026-12-30 16:57:09","BOULEVARD","Cuota","PLAN FLEXIBLE PRO DEBITO AUTOMATICO COUNTER",9900,"Tarjeta","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260005514",""],
+["2026-12-30 16:45:54","CIUDADELA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Datáfono","ALIN JAMALITH TARAZONA CARVAJAL","pagado","Primera cuota de siempre","20260003951",""],
 ["2026-12-30 16:45:31","JARDIN PLAZA","Bono de espacio","Tiquetera 8",84000,"Datáfono","ALEXANDRA MILENA GONZALEZ SUESCUN","pagado","","20260004835",""],
 ["2026-12-30 16:44:49","DE LA CUESTA","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260005737",""],
 ["2026-12-30 16:44:14","SAN PIO","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","devolución","Cuota renovada","20260005624","20260005623 - 30/12/2026"],
