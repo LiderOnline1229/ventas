@@ -1,5 +1,8 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 12:58:19","CEIBA 2","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006886",""],
+SABANA_MES['2026-12'] = [["2026-12-30 13:06:26","PARQUE CENTRAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260002890",""],
+["2026-12-30 13:05:43","CAÑAVERAL","Bono de espacio","Tiquetera 8",84000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","","20260002908",""],
+["2026-12-30 13:03:50","CAÑAVERAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260002907",""],
+["2026-12-30 12:58:19","CEIBA 2","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","BREINER FABIAN SANCHEZ GARCIA","pagado","Primera cuota de siempre","20260006886",""],
 ["2026-12-30 12:55:17","PRADO","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","NATALIA ANDREA RANGEL TORRA","pagado","Primera cuota de siempre","20260004730",""],
 ["2026-12-30 12:49:48","CIUDADELA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260003946",""],
 ["2026-12-30 12:44:35","PROVENZA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUNIOR SANTIAGO RANGEL DUARTE","pagado","Primera cuota de siempre","20260003470",""],
