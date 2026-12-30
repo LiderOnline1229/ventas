@@ -1,5 +1,12 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-30 10:44:54","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Kely xiomara pastran mora","pagado","","20260005498",""],
+SABANA_MES['2026-12'] = [["2026-12-30 11:00:08","BOULEVARD","Cuota","PLAN FLEXIBLE PRO CAMBIO DE TARJETA",99000,"Tarjeta","","pagado","Primera cuota de siempre","20260005500",""],
+["2026-12-30 10:59:06","CAÑAVERAL","Cuota","CORTESIA 30 DIAS",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260002903",""],
+["2026-12-30 10:58:33","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","LILIANA SUAREZ","pagado","Cuota cambiada","20260005499",""],
+["2026-12-30 10:58:18","DE LA CUESTA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","ALIN JAMALITH TARAZONA CARVAJAL","pagado","Primera cuota de siempre","20260005724",""],
+["2026-12-30 10:58:09","PRADO","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260004727",""],
+["2026-12-30 10:56:03","PROVENZA","Cuota","CONTROL INTERNO",0,"Otro","Monica suarez","pagado","Primera cuota de siempre","20260003466",""],
+["2026-12-30 10:52:38","CIUDADELA","Bono servicio profesional","VALORACION FISICA INCLUIDA EN EL PLAN",0,"Gratis","ANA MARIA FLOREZ","pagado","","20260003940",""],
+["2026-12-30 10:44:54","BOULEVARD","Bono de espacio","ACCESS 1 DAY",0,"Gratis","Kely xiomara pastran mora","pagado","","20260005498",""],
 ["2026-12-30 10:43:05","SAN PIO","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Cuota cambiada","20260005611",""],
 ["2026-12-30 10:42:08","CIUDADELA","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","ANA MARIA FLOREZ","pagado","Primera cuota de siempre","20260003939",""],
 ["2026-12-30 10:40:44","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","SERGIO ANDRES VILLAMIZAR BERNAL","pagado","Primera cuota de siempre","20260005497",""],
