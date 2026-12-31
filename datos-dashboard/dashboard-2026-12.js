@@ -1,5 +1,7 @@
 window.SABANA_MES = window.SABANA_MES || {};
-SABANA_MES['2026-12'] = [["2026-12-31 08:56:32","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260005527",""],
+SABANA_MES['2026-12'] = [["2026-12-31 08:58:52","PROVENZA","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JORGE  IVAN VALDE","pagado","Cuota cambiada","20260003483",""],
+["2026-12-31 08:58:16","CAÑAVERAL","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Transferencia","JHON ALEXANDER GUARIN CORREDOR","pagado","Primera cuota de siempre","20260002917",""],
+["2026-12-31 08:56:32","BOULEVARD","Cuota","PLAN 3 MESES  + 3 MESES GRATIS",380000,"Transferencia","JUAN SEBASTIAN MANTILLA CHAPARRO","pagado","Primera cuota de siempre","20260005527",""],
 ["2026-12-31 08:51:17","CEIBA 2","Cuota","PLAN 9 MESES + 4 MESES OBSEQUO",650000,"Tarjeta","SIN ASESOR","pagado","Primera cuota de siempre","20260006904",""],
 ["2026-12-31 08:46:48","CIUDADELA","Cuota","PLAN 4  MESES + 4 MESES GRATIS",480000,"Transferencia","TATIANA CAROLINA ORDUZ GOMEZ","pagado","Primera cuota de siempre","20260003963",""],
 ["2026-12-31 08:46:27","JARDIN PLAZA","Cuota","PLAN 5 MESES + 5 MESES GRATIS",580000,"Transferencia","DANICA ANDREA GARCIA MONTERO","pagado","Primera cuota de siempre","20260004841",""],
